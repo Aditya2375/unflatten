@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unflatten - rebuild document structure from flattened text lines</title>
+<meta name="description" content="A rule-based layout analyser that recovers reading order, headings, lists and tables from positioned text lines, scored page by page against gold structure and a naive baseline. Runs fully in the browser.">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap head-row">
+    <div class="brand"><img src="icon.svg" alt="" width="34" height="34"><div><h1>Unflatten</h1><p class="tag">rebuild document structure from flattened text lines</p></div></div>
+    <nav>
+      <a href="#pages" data-tab="pages" class="tab on">Pages</a>
+      <a href="#leaderboard" data-tab="leaderboard" class="tab">Leaderboard</a>
+      <a href="#method" data-tab="method" class="tab">Method</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+  <section id="tab-pages" class="panel">
+    <p class="lede">A PDF text extractor gives you lines with positions and font sizes, not structure. <strong>Unflatten</strong> rebuilds reading order, headings, lists and tables from those lines with plain geometry rules. Every page here is synthetic, with its gold structure specified by construction. Pick a page and switch between the gold answer, the engine and a naive top-to-bottom dump. Red outlines mark boxes the chosen view labels differently from gold.</p>
+    <div class="ask-bar">
+      <select id="p-select" aria-label="page"></select>
+      <div class="seg" id="view-seg" role="group" aria-label="view">
+        <button type="button" data-view="gold">Gold</button>
+        <button type="button" data-view="engine" class="on">Engine</button>
+        <button type="button" data-view="baseline">Baseline</button>
+      </div>
+    </div>
+    <div class="legend">
+      <span><i class="sw body"></i>text</span><span><i class="sw heading"></i>heading</span><span><i class="sw list"></i>list item</span><span><i class="sw cell"></i>table cell</span><span><i class="sw furniture"></i>header or footer</span><span class="fine">numbers = reading order</span>
+    </div>
+    <div class="page-wrap">
+      <div id="sheet-host"></div>
+      <div>
+        <div class="chips" id="p-scores"></div>
+        <p class="fine" id="p-note"></p>
+        <h3>Recovered Markdown</h3>
+        <pre class="md" id="p-md"></pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-leaderboard" class="panel hidden">
+    <p class="lede">Scores are averaged over pages. The hand set has 24 pages written to exercise each rule, plus four adversarial ones; three of those still beat the rules. The stress set has 40 randomly composed pages generated after most thresholds were frozen. The noisy set is the same 40 pages after split lines, position wobble and width error. Everything is recomputed in your browser on load.</p>
+    <h2>Hand set (24 pages)</h2>
+    <div class="table-scroll"><table id="agg-hand"><thead></thead><tbody></tbody></table></div>
+    <h2>Stress set (40 random pages)</h2>
+    <div class="table-scroll"><table id="agg-stress"><thead></thead><tbody></tbody></table></div>
+    <h2>Noisy set (the stress pages with extraction damage)</h2>
+    <div class="table-scroll"><table id="agg-noisy"><thead></thead><tbody></tbody></table></div>
+    <h2>Pages where the engine loses points</h2>
+    <div class="table-scroll"><table id="losses"><thead><tr><th>Page</th><th>Set</th><th>What it is</th><th>Metric</th><th>Engine</th><th>Baseline</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section id="tab-method" class="panel hidden">
+    <dl class="method-dl">
+      <dt>Input</dt><dd>Boxes with x, y, width, height, font size, bold flag and text, one box per text line (or per table cell). This is what a PDF text extractor reports. Nothing here parses a PDF or reads pixels.</dd>
+      <dt>Furniture</dt><dd>Text in the top or bottom 6% of the page that is smaller than 0.9 times the body size is treated as a running header or footer and dropped from the reading order.</dd>
+      <dt>Tables</dt><dd>Short boxes (110 pt or narrower) are grouped into rows by y. A run of at least three consecutive rows with two or more cells each, whose left edges fall on shared column anchors and with no other text inside the rectangle, becomes one table. Tables with ruled lines, merged cells or wide cells are out of scope.</dd>
+      <dt>Reading order</dt><dd>XY-cut over lines and whole tables. It looks for a vertical gutter of at least 14 pt first and splits into columns. If there is none, it cuts the page at its single widest horizontal gap and recurses. Cutting at every gap would slice side-by-side columns into rows and interleave them.</dd>
+      <dt>Headings and lists</dt><dd>A heading is a line at least 1.2 times the body size, or a short bold line with no end punctuation. Its level is its rank among the heading styles on that page. List items start with a bullet or a number and keep their wrapped lines.</dd>
+      <dt>Scoring</dt><dd>Order is the fraction of gold line pairs kept in the same relative order, with dropped lines counting against it. Furniture, heading (id and level), list item and table cell (row, column, line) scores are F1. The baseline sorts lines top to bottom, then left to right, with no columns, tables or furniture handling. It uses the same size rule for headings (the engine adds a bold-line branch) so the comparison is about layout.</dd>
+      <dt>Limits</dt><dd>The pages are synthetic and monospaced, so the engine meets cleaner geometry than a real PDF gives. Thresholds were set on the hand set. The stress set was generated afterwards and still shares the generator's habits. Narrow gutters, a centered title over a left-aligned strip and column text that looks like a table all fail, and the Pages tab shows each one.</dd>
+    </dl>
+    <p class="fine">Inspired by Docling (MIT), which does layout analysis and table structure with trained models on real documents. Unflatten does not use Docling code or models.</p>
+  </section>
+</main>
+<footer><div class="wrap">MIT licensed. Inspired by <a href="https://github.com/docling-project/docling">Docling</a>. All pages are synthetic.</div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

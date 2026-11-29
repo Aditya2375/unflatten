@@ -1,0 +1,7144 @@
+{
+ "meta": {
+  "generator": "scripts/make-pages.mjs",
+  "seed": 20261129,
+  "page": [
+   612,
+   792
+  ],
+  "note": "hand-authored synthetic pages; gold structure specified by construction"
+ },
+ "pages": [
+  {
+   "id": "s1",
+   "kind": "single column",
+   "note": "one column, three heading levels",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 54,
+     "y": 24.6,
+     "w": 144,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Notice"
+    },
+    {
+     "id": "b1",
+     "x": 286,
+     "y": 755.8,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 31"
+    },
+    {
+     "id": "b2",
+     "x": 54.4,
+     "y": 69.2,
+     "w": 264,
+     "h": 22,
+     "size": 22,
+     "bold": true,
+     "text": "Quay Operations Handbook"
+    },
+    {
+     "id": "b3",
+     "x": 53.7,
+     "y": 106.9,
+     "w": 495,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The quay wall closes each ferry berth so that late arrivals can be logged. The harbor gate"
+    },
+    {
+     "id": "b4",
+     "x": 54.3,
+     "y": 121.2,
+     "w": 484,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "assigns each signal lamp as long as the channel stays open. The lock keeper records each"
+    },
+    {
+     "id": "b5",
+     "x": 54.1,
+     "y": 135.3,
+     "w": 253,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "signal lamp as long as the channel stays open."
+    },
+    {
+     "id": "b6",
+     "x": 53.6,
+     "y": 157.8,
+     "w": 82.5,
+     "h": 15,
+     "size": 15,
+     "bold": true,
+     "text": "Berth rules"
+    },
+    {
+     "id": "b7",
+     "x": 54,
+     "y": 185.4,
+     "w": 462,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The tide table audits each tide table after the weekly safety review. The tide table"
+    },
+    {
+     "id": "b8",
+     "x": 54.2,
+     "y": 200,
+     "w": 478.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "signals each dredging crew once the water level is confirmed. The dredging crew reports"
+    },
+    {
+     "id": "b9",
+     "x": 53.7,
+     "y": 214.2,
+     "w": 467.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each lock keeper so that late arrivals can be logged. The cargo manifest reports each"
+    },
+    {
+     "id": "b10",
+     "x": 54.1,
+     "y": 228.4,
+     "w": 275,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "dredging crew so that late arrivals can be logged."
+    },
+    {
+     "id": "b11",
+     "x": 54.4,
+     "y": 250.3,
+     "w": 478.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The tide table audits each mooring line after the weekly safety review. The harbor gate"
+    },
+    {
+     "id": "b12",
+     "x": 53.9,
+     "y": 264.2,
+     "w": 313.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "assigns each ferry berth before the morning shift begins."
+    },
+    {
+     "id": "b13",
+     "x": 53.6,
+     "y": 286.4,
+     "w": 90,
+     "h": 15,
+     "size": 15,
+     "bold": true,
+     "text": "Night shifts"
+    },
+    {
+     "id": "b14",
+     "x": 54.3,
+     "y": 313.7,
+     "w": 484,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The mooring line assigns each dredging crew once the water level is confirmed. The cargo"
+    },
+    {
+     "id": "b15",
+     "x": 53.6,
+     "y": 328,
+     "w": 495,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "manifest closes each tide table whenever the pilot requests a berth. The quay wall assigns"
+    },
+    {
+     "id": "b16",
+     "x": 53.8,
+     "y": 342.5,
+     "w": 269.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each lock keeper before the morning shift begins."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     },
+     {
+      "id": "b6",
+      "level": 2
+     },
+     {
+      "id": "b13",
+      "level": 2
+     }
+    ],
+    "listItems": [],
+    "tables": []
+   }
+  },
+  {
+   "id": "s2",
+   "kind": "single column",
+   "note": "long prose, no frame",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 53.9,
+     "y": 60.1,
+     "w": 170,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Dredging Schedule"
+    },
+    {
+     "id": "b1",
+     "x": 54.4,
+     "y": 94.2,
+     "w": 489.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The tide table inspects each fuel barge whenever the pilot requests a berth. The dredging"
+    },
+    {
+     "id": "b2",
+     "x": 53.7,
+     "y": 107.7,
+     "w": 478.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "crew assigns each lock keeper as long as the channel stays open. The pilot boat reports"
+    },
+    {
+     "id": "b3",
+     "x": 54.3,
+     "y": 122.7,
+     "w": 484,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each pilot boat during the second spring tide. The customs shed signals each lock keeper"
+    },
+    {
+     "id": "b4",
+     "x": 53.9,
+     "y": 136.6,
+     "w": 484,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "during the second spring tide. The lock keeper reports each fuel barge during the second"
+    },
+    {
+     "id": "b5",
+     "x": 53.8,
+     "y": 150.9,
+     "w": 66,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "spring tide."
+    },
+    {
+     "id": "b6",
+     "x": 54.3,
+     "y": 173.7,
+     "w": 495,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The fuel barge records each fuel barge as long as the channel stays open. The mooring line"
+    },
+    {
+     "id": "b7",
+     "x": 54,
+     "y": 187.4,
+     "w": 500.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "schedules each harbor gate after the weekly safety review. The harbor gate closes each tide"
+    },
+    {
+     "id": "b8",
+     "x": 53.6,
+     "y": 202.7,
+     "w": 500.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "table after the weekly safety review. The signal lamp closes each fuel barge as long as the"
+    },
+    {
+     "id": "b9",
+     "x": 53.8,
+     "y": 216.1,
+     "w": 489.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "channel stays open. The lock keeper records each harbor gate so that late arrivals can be"
+    },
+    {
+     "id": "b10",
+     "x": 53.7,
+     "y": 231.3,
+     "w": 38.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "logged."
+    },
+    {
+     "id": "b11",
+     "x": 53.8,
+     "y": 252.3,
+     "w": 467.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The harbor gate audits each pilot boat during the second spring tide. The harbor gate"
+    },
+    {
+     "id": "b12",
+     "x": 53.6,
+     "y": 266.6,
+     "w": 500.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "audits each harbor gate once the water level is confirmed. The quay wall clears each harbor"
+    },
+    {
+     "id": "b13",
+     "x": 54.2,
+     "y": 281.1,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "gate whenever the pilot requests a berth."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b0",
+     "b1",
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13"
+    ],
+    "furniture": [],
+    "headings": [
+     {
+      "id": "b0",
+      "level": 1
+     }
+    ],
+    "listItems": [],
+    "tables": []
+   }
+  },
+  {
+   "id": "s3",
+   "kind": "single column",
+   "note": "bulleted and numbered lists",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 53.9,
+     "y": 23.3,
+     "w": 160,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Checklists"
+    },
+    {
+     "id": "b1",
+     "x": 286,
+     "y": 756.2,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 33"
+    },
+    {
+     "id": "b2",
+     "x": 53.7,
+     "y": 70.7,
+     "w": 140,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Gate Checklist"
+    },
+    {
+     "id": "b3",
+     "x": 53.8,
+     "y": 104.6,
+     "w": 500.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The fuel barge repairs each fuel barge so that late arrivals can be logged. The lock keeper"
+    },
+    {
+     "id": "b4",
+     "x": 53.8,
+     "y": 118.6,
+     "w": 313.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "records each quay wall once the water level is confirmed."
+    },
+    {
+     "id": "b5",
+     "x": 53.9,
+     "y": 140.5,
+     "w": 423.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "• The dredging crew schedules each tide table after the weekly safety review."
+    },
+    {
+     "id": "b6",
+     "x": 54.2,
+     "y": 156.7,
+     "w": 418,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "• The dredging crew records each tide table before the morning shift begins."
+    },
+    {
+     "id": "b7",
+     "x": 54.3,
+     "y": 172.9,
+     "w": 198,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "• Confirm the channel marker is lit."
+    },
+    {
+     "id": "b8",
+     "x": 53.7,
+     "y": 196.1,
+     "w": 37.5,
+     "h": 15,
+     "size": 15,
+     "bold": true,
+     "text": "Steps"
+    },
+    {
+     "id": "b9",
+     "x": 54,
+     "y": 222.8,
+     "w": 456.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "1. The harbor gate signals each cargo manifest whenever the pilot requests a berth."
+    },
+    {
+     "id": "b10",
+     "x": 54.1,
+     "y": 238.8,
+     "w": 407,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "2. The fuel barge signals each signal lamp after the weekly safety review."
+    },
+    {
+     "id": "b11",
+     "x": 54.4,
+     "y": 256,
+     "w": 396,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "3. The tide table reports each fuel barge during the second spring tide."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     },
+     {
+      "id": "b8",
+      "level": 2
+     }
+    ],
+    "listItems": [
+     "b5",
+     "b6",
+     "b7",
+     "b9",
+     "b10",
+     "b11"
+    ],
+    "tables": []
+   }
+  },
+  {
+   "id": "t1",
+   "kind": "two columns",
+   "note": "centered title spans the gutter, header and footer",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 54.4,
+     "y": 23.3,
+     "w": 144,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Weekly"
+    },
+    {
+     "id": "b1",
+     "x": 286.2,
+     "y": 755.9,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 39"
+    },
+    {
+     "id": "b2",
+     "x": 189.7,
+     "y": 70.4,
+     "w": 230,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Tidewater Weekly Report"
+    },
+    {
+     "id": "b3",
+     "x": 53.5,
+     "y": 103.2,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The fuel barge closes each pilot boat after"
+    },
+    {
+     "id": "b4",
+     "x": 54.4,
+     "y": 117.6,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "the weekly safety review. The ferry berth"
+    },
+    {
+     "id": "b5",
+     "x": 53.6,
+     "y": 133,
+     "w": 214.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "assigns each dredging crew so that late"
+    },
+    {
+     "id": "b6",
+     "x": 53.6,
+     "y": 147.4,
+     "w": 209,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "arrivals can be logged. The pilot boat"
+    },
+    {
+     "id": "b7",
+     "x": 54.3,
+     "y": 161.3,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "assigns each harbor gate after the weekly"
+    },
+    {
+     "id": "b8",
+     "x": 54.3,
+     "y": 175.5,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "safety review. The cargo manifest repairs"
+    },
+    {
+     "id": "b9",
+     "x": 53.5,
+     "y": 189.1,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each mooring line before the morning shift"
+    },
+    {
+     "id": "b10",
+     "x": 53.9,
+     "y": 203.8,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "begins. The ferry berth records each pilot"
+    },
+    {
+     "id": "b11",
+     "x": 53.8,
+     "y": 218.2,
+     "w": 203.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "boat before the morning shift begins."
+    },
+    {
+     "id": "b12",
+     "x": 317.7,
+     "y": 104.2,
+     "w": 209,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The fuel barge clears each ferry berth"
+    },
+    {
+     "id": "b13",
+     "x": 318,
+     "y": 119,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "whenever the pilot requests a berth. The"
+    },
+    {
+     "id": "b14",
+     "x": 318.2,
+     "y": 132.4,
+     "w": 203.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "customs shed clears each customs shed"
+    },
+    {
+     "id": "b15",
+     "x": 317.8,
+     "y": 146.6,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "whenever the pilot requests a berth. The"
+    },
+    {
+     "id": "b16",
+     "x": 317.6,
+     "y": 161.3,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "mooring line assigns each harbor gate after"
+    },
+    {
+     "id": "b17",
+     "x": 318.4,
+     "y": 175.6,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "the weekly safety review. The fuel barge"
+    },
+    {
+     "id": "b18",
+     "x": 318.2,
+     "y": 189.1,
+     "w": 203.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "closes each fuel barge as long as the"
+    },
+    {
+     "id": "b19",
+     "x": 318,
+     "y": 204.6,
+     "w": 198,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "channel stays open. The customs shed"
+    },
+    {
+     "id": "b20",
+     "x": 317.6,
+     "y": 219.1,
+     "w": 209,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "records each mooring line whenever the"
+    },
+    {
+     "id": "b21",
+     "x": 318.1,
+     "y": 232.7,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "pilot requests a berth."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19",
+     "b20",
+     "b21"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     }
+    ],
+    "listItems": [],
+    "tables": []
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "two columns",
+   "note": "subheading inside each column",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 54.5,
+     "y": 23.8,
+     "w": 144,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Review"
+    },
+    {
+     "id": "b1",
+     "x": 285.5,
+     "y": 755.8,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 35"
+    },
+    {
+     "id": "b2",
+     "x": 54.1,
+     "y": 69.4,
+     "w": 130,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Annual Review"
+    },
+    {
+     "id": "b3",
+     "x": 54.3,
+     "y": 103.7,
+     "w": 52.5,
+     "h": 15,
+     "size": 15,
+     "bold": true,
+     "text": "Traffic"
+    },
+    {
+     "id": "b4",
+     "x": 54.1,
+     "y": 131.1,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The ferry berth records each signal lamp"
+    },
+    {
+     "id": "b5",
+     "x": 53.7,
+     "y": 145.3,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "after the weekly safety review. The ferry"
+    },
+    {
+     "id": "b6",
+     "x": 53.6,
+     "y": 159.8,
+     "w": 214.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "berth signals each pilot boat after the"
+    },
+    {
+     "id": "b7",
+     "x": 54.2,
+     "y": 173.6,
+     "w": 203.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "weekly safety review. The lock keeper"
+    },
+    {
+     "id": "b8",
+     "x": 54.3,
+     "y": 189.1,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "clears each mooring line during the second"
+    },
+    {
+     "id": "b9",
+     "x": 53.6,
+     "y": 203.8,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "spring tide. The signal lamp schedules each"
+    },
+    {
+     "id": "b10",
+     "x": 53.6,
+     "y": 217.1,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "mooring line during the second spring tide."
+    },
+    {
+     "id": "b11",
+     "x": 318.3,
+     "y": 103.3,
+     "w": 37.5,
+     "h": 15,
+     "size": 15,
+     "bold": true,
+     "text": "Costs"
+    },
+    {
+     "id": "b12",
+     "x": 317.6,
+     "y": 130.9,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The ferry berth clears each ferry berth so"
+    },
+    {
+     "id": "b13",
+     "x": 318.2,
+     "y": 146,
+     "w": 203.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "that late arrivals can be logged. The"
+    },
+    {
+     "id": "b14",
+     "x": 317.7,
+     "y": 159.3,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "harbor gate closes each pilot boat so that"
+    },
+    {
+     "id": "b15",
+     "x": 318.4,
+     "y": 174.2,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "late arrivals can be logged. The pilot boat"
+    },
+    {
+     "id": "b16",
+     "x": 318.2,
+     "y": 188.8,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "records each lock keeper during the second"
+    },
+    {
+     "id": "b17",
+     "x": 318.1,
+     "y": 203.5,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "spring tide. The harbor gate inspects each"
+    },
+    {
+     "id": "b18",
+     "x": 317.8,
+     "y": 216.8,
+     "w": 192.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "ferry berth once the water level is"
+    },
+    {
+     "id": "b19",
+     "x": 318.1,
+     "y": 231.7,
+     "w": 55,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "confirmed."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     },
+     {
+      "id": "b3",
+      "level": 2
+     },
+     {
+      "id": "b11",
+      "level": 2
+     }
+    ],
+    "listItems": [],
+    "tables": []
+   }
+  },
+  {
+   "id": "t3",
+   "kind": "two columns",
+   "note": "short left-aligned title above the columns",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 54.4,
+     "y": 23.3,
+     "w": 140,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Brief"
+    },
+    {
+     "id": "b1",
+     "x": 286.1,
+     "y": 755.3,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 16"
+    },
+    {
+     "id": "b2",
+     "x": 54.3,
+     "y": 69.2,
+     "w": 63,
+     "h": 18,
+     "size": 18,
+     "bold": true,
+     "text": "Summary"
+    },
+    {
+     "id": "b3",
+     "x": 53.7,
+     "y": 101.7,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The dredging crew repairs each pilot boat"
+    },
+    {
+     "id": "b4",
+     "x": 53.9,
+     "y": 115.5,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "so that late arrivals can be logged. The"
+    },
+    {
+     "id": "b5",
+     "x": 53.6,
+     "y": 129.2,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "quay wall repairs each quay wall after the"
+    },
+    {
+     "id": "b6",
+     "x": 53.6,
+     "y": 144.1,
+     "w": 203.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "weekly safety review. The ferry berth"
+    },
+    {
+     "id": "b7",
+     "x": 54.5,
+     "y": 158.2,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "clears each quay wall once the water level"
+    },
+    {
+     "id": "b8",
+     "x": 53.9,
+     "y": 172.4,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "is confirmed. The pilot boat reports each"
+    },
+    {
+     "id": "b9",
+     "x": 54.1,
+     "y": 188,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "customs shed during the second spring tide."
+    },
+    {
+     "id": "b10",
+     "x": 54.2,
+     "y": 201.1,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The lock keeper signals each mooring line"
+    },
+    {
+     "id": "b11",
+     "x": 53.6,
+     "y": 215.4,
+     "w": 170.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "after the weekly safety review."
+    },
+    {
+     "id": "b12",
+     "x": 317.7,
+     "y": 101.3,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The harbor gate clears each cargo manifest"
+    },
+    {
+     "id": "b13",
+     "x": 317.5,
+     "y": 114.9,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "before the morning shift begins. The lock"
+    },
+    {
+     "id": "b14",
+     "x": 318.3,
+     "y": 130.6,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "keeper reports each cargo manifest whenever"
+    },
+    {
+     "id": "b15",
+     "x": 317.7,
+     "y": 144.6,
+     "w": 214.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "the pilot requests a berth. The mooring"
+    },
+    {
+     "id": "b16",
+     "x": 317.5,
+     "y": 159.3,
+     "w": 209,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "line closes each ferry berth after the"
+    },
+    {
+     "id": "b17",
+     "x": 317.9,
+     "y": 173.7,
+     "w": 214.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "weekly safety review. The dredging crew"
+    },
+    {
+     "id": "b18",
+     "x": 318,
+     "y": 187.7,
+     "w": 198,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "inspects each lock keeper before the"
+    },
+    {
+     "id": "b19",
+     "x": 318.2,
+     "y": 201.9,
+     "w": 115.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "morning shift begins."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     }
+    ],
+    "listItems": [],
+    "tables": []
+   }
+  },
+  {
+   "id": "t4",
+   "kind": "two columns",
+   "note": "uneven column lengths",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 54.1,
+     "y": 24.8,
+     "w": 136,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Memo"
+    },
+    {
+     "id": "b1",
+     "x": 286.2,
+     "y": 756.6,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 32"
+    },
+    {
+     "id": "b2",
+     "x": 199.6,
+     "y": 70,
+     "w": 130,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Memo to Crews"
+    },
+    {
+     "id": "b3",
+     "x": 54,
+     "y": 103.8,
+     "w": 214.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The lock keeper assigns each fuel barge"
+    },
+    {
+     "id": "b4",
+     "x": 54.5,
+     "y": 117.7,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "after the weekly safety review. The cargo"
+    },
+    {
+     "id": "b5",
+     "x": 54,
+     "y": 132.5,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "manifest repairs each tide table after the"
+    },
+    {
+     "id": "b6",
+     "x": 53.6,
+     "y": 146.7,
+     "w": 209,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "weekly safety review. The customs shed"
+    },
+    {
+     "id": "b7",
+     "x": 53.7,
+     "y": 161.8,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "schedules each signal lamp as long as the"
+    },
+    {
+     "id": "b8",
+     "x": 54.2,
+     "y": 176.3,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "channel stays open. The fuel barge signals"
+    },
+    {
+     "id": "b9",
+     "x": 54.1,
+     "y": 190.4,
+     "w": 203.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each dredging crew whenever the pilot"
+    },
+    {
+     "id": "b10",
+     "x": 54.3,
+     "y": 204.7,
+     "w": 214.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "requests a berth. The tide table clears"
+    },
+    {
+     "id": "b11",
+     "x": 54.1,
+     "y": 217.6,
+     "w": 214.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each fuel barge once the water level is"
+    },
+    {
+     "id": "b12",
+     "x": 54.5,
+     "y": 232.3,
+     "w": 203.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "confirmed. The tide table clears each"
+    },
+    {
+     "id": "b13",
+     "x": 54.4,
+     "y": 247.4,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "dredging crew as long as the channel stays"
+    },
+    {
+     "id": "b14",
+     "x": 53.6,
+     "y": 260.9,
+     "w": 198,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "open. The cargo manifest audits each"
+    },
+    {
+     "id": "b15",
+     "x": 54.3,
+     "y": 275.9,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "customs shed during the second spring tide."
+    },
+    {
+     "id": "b16",
+     "x": 317.7,
+     "y": 104.6,
+     "w": 209,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The ferry berth audits each tide table"
+    },
+    {
+     "id": "b17",
+     "x": 317.7,
+     "y": 118.8,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "whenever the pilot requests a berth. The"
+    },
+    {
+     "id": "b18",
+     "x": 317.9,
+     "y": 132.6,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "tide table clears each tide table so that"
+    },
+    {
+     "id": "b19",
+     "x": 317.6,
+     "y": 146.6,
+     "w": 154,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "late arrivals can be logged."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     }
+    ],
+    "listItems": [],
+    "tables": []
+   }
+  },
+  {
+   "id": "t5",
+   "kind": "two columns",
+   "note": "full-width caption between two two-column blocks",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 54.1,
+     "y": 23.8,
+     "w": 148,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Figures"
+    },
+    {
+     "id": "b1",
+     "x": 286.4,
+     "y": 756.1,
+     "w": 24,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 2"
+    },
+    {
+     "id": "b2",
+     "x": 199.7,
+     "y": 69.3,
+     "w": 140,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Channel Survey"
+    },
+    {
+     "id": "b3",
+     "x": 54,
+     "y": 104.7,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The dredging crew schedules each dredging"
+    },
+    {
+     "id": "b4",
+     "x": 54.3,
+     "y": 117.9,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "crew once the water level is confirmed. The"
+    },
+    {
+     "id": "b5",
+     "x": 54.1,
+     "y": 133.4,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "harbor gate assigns each quay wall as long"
+    },
+    {
+     "id": "b6",
+     "x": 53.9,
+     "y": 146.4,
+     "w": 198,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "as the channel stays open. The cargo"
+    },
+    {
+     "id": "b7",
+     "x": 53.6,
+     "y": 161.3,
+     "w": 214.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "manifest repairs each cargo manifest so"
+    },
+    {
+     "id": "b8",
+     "x": 54,
+     "y": 174.8,
+     "w": 181.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "that late arrivals can be logged."
+    },
+    {
+     "id": "b9",
+     "x": 317.7,
+     "y": 104.3,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The harbor gate assigns each dredging crew"
+    },
+    {
+     "id": "b10",
+     "x": 317.5,
+     "y": 118.1,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "after the weekly safety review. The fuel"
+    },
+    {
+     "id": "b11",
+     "x": 317.7,
+     "y": 132.3,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "barge records each tide table whenever the"
+    },
+    {
+     "id": "b12",
+     "x": 318.4,
+     "y": 147.5,
+     "w": 203.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "pilot requests a berth. The quay wall"
+    },
+    {
+     "id": "b13",
+     "x": 318.1,
+     "y": 161.2,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "assigns each pilot boat whenever the pilot"
+    },
+    {
+     "id": "b14",
+     "x": 317.6,
+     "y": 176,
+     "w": 93.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "requests a berth."
+    },
+    {
+     "id": "b15",
+     "x": 54.5,
+     "y": 212.1,
+     "w": 440,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Figure 1. Depth soundings taken across the main channel during the spring survey season."
+    },
+    {
+     "id": "b16",
+     "x": 53.7,
+     "y": 238.9,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The dredging crew clears each dredging crew"
+    },
+    {
+     "id": "b17",
+     "x": 54.1,
+     "y": 252.9,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "after the weekly safety review. The fuel"
+    },
+    {
+     "id": "b18",
+     "x": 53.7,
+     "y": 267.6,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "barge clears each quay wall as long as the"
+    },
+    {
+     "id": "b19",
+     "x": 54,
+     "y": 282.1,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "channel stays open. The quay wall records"
+    },
+    {
+     "id": "b20",
+     "x": 54.3,
+     "y": 296.4,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each tide table so that late arrivals can"
+    },
+    {
+     "id": "b21",
+     "x": 54,
+     "y": 310.2,
+     "w": 55,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "be logged."
+    },
+    {
+     "id": "b22",
+     "x": 318.1,
+     "y": 238.2,
+     "w": 198,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The fuel barge closes each quay wall"
+    },
+    {
+     "id": "b23",
+     "x": 318.1,
+     "y": 252.7,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "whenever the pilot requests a berth. The"
+    },
+    {
+     "id": "b24",
+     "x": 318.1,
+     "y": 267.5,
+     "w": 203.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "mooring line records each lock keeper"
+    },
+    {
+     "id": "b25",
+     "x": 318,
+     "y": 282.1,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "during the second spring tide. The signal"
+    },
+    {
+     "id": "b26",
+     "x": 317.7,
+     "y": 295.2,
+     "w": 209,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "lamp closes each signal lamp after the"
+    },
+    {
+     "id": "b27",
+     "x": 318.1,
+     "y": 309.6,
+     "w": 115.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "weekly safety review."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19",
+     "b20",
+     "b21",
+     "b22",
+     "b23",
+     "b24",
+     "b25",
+     "b26",
+     "b27"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     }
+    ],
+    "listItems": [],
+    "tables": []
+   }
+  },
+  {
+   "id": "c1",
+   "kind": "three columns",
+   "note": "newsletter",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 54.2,
+     "y": 24.7,
+     "w": 160,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Newsletter"
+    },
+    {
+     "id": "b1",
+     "x": 286.5,
+     "y": 755.7,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 35"
+    },
+    {
+     "id": "b2",
+     "x": 54.3,
+     "y": 70.1,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The harbor gate inspects"
+    },
+    {
+     "id": "b3",
+     "x": 53.6,
+     "y": 83.9,
+     "w": 137.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each ferry berth whenever"
+    },
+    {
+     "id": "b4",
+     "x": 54,
+     "y": 98.4,
+     "w": 148.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "the pilot requests a berth."
+    },
+    {
+     "id": "b5",
+     "x": 54.4,
+     "y": 113.2,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The mooring line closes"
+    },
+    {
+     "id": "b6",
+     "x": 54.4,
+     "y": 127.3,
+     "w": 148.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each harbor gate during the"
+    },
+    {
+     "id": "b7",
+     "x": 54.1,
+     "y": 141.2,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "second spring tide. The"
+    },
+    {
+     "id": "b8",
+     "x": 54,
+     "y": 155.9,
+     "w": 143,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "quay wall clears each fuel"
+    },
+    {
+     "id": "b9",
+     "x": 54.1,
+     "y": 169.8,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "barge before the morning"
+    },
+    {
+     "id": "b10",
+     "x": 54.2,
+     "y": 184,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "shift begins. The cargo"
+    },
+    {
+     "id": "b11",
+     "x": 54.3,
+     "y": 198.3,
+     "w": 115.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "manifest repairs each"
+    },
+    {
+     "id": "b12",
+     "x": 54.1,
+     "y": 213.7,
+     "w": 121,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "customs shed after the"
+    },
+    {
+     "id": "b13",
+     "x": 54.5,
+     "y": 227.2,
+     "w": 115.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "weekly safety review."
+    },
+    {
+     "id": "b14",
+     "x": 230,
+     "y": 70.4,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The ferry berth repairs"
+    },
+    {
+     "id": "b15",
+     "x": 230.3,
+     "y": 84.6,
+     "w": 148.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each quay wall so that late"
+    },
+    {
+     "id": "b16",
+     "x": 229.9,
+     "y": 98,
+     "w": 148.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "arrivals can be logged. The"
+    },
+    {
+     "id": "b17",
+     "x": 230.5,
+     "y": 113.5,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "tide table reports each"
+    },
+    {
+     "id": "b18",
+     "x": 230.2,
+     "y": 127.6,
+     "w": 121,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "lock keeper during the"
+    },
+    {
+     "id": "b19",
+     "x": 230.5,
+     "y": 141.2,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "second spring tide. The"
+    },
+    {
+     "id": "b20",
+     "x": 230.1,
+     "y": 156.5,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "tide table repairs each"
+    },
+    {
+     "id": "b21",
+     "x": 229.8,
+     "y": 169.4,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "quay wall once the water"
+    },
+    {
+     "id": "b22",
+     "x": 230.4,
+     "y": 183.6,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "level is confirmed. The"
+    },
+    {
+     "id": "b23",
+     "x": 230.1,
+     "y": 198.3,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "customs shed audits each"
+    },
+    {
+     "id": "b24",
+     "x": 229.6,
+     "y": 212.2,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "pilot boat whenever the"
+    },
+    {
+     "id": "b25",
+     "x": 230.4,
+     "y": 227.3,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "pilot requests a berth."
+    },
+    {
+     "id": "b26",
+     "x": 406.1,
+     "y": 69.3,
+     "w": 148.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The lock keeper audits each"
+    },
+    {
+     "id": "b27",
+     "x": 405.8,
+     "y": 83.5,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "dredging crew during the"
+    },
+    {
+     "id": "b28",
+     "x": 406.1,
+     "y": 98,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "second spring tide. The"
+    },
+    {
+     "id": "b29",
+     "x": 405.9,
+     "y": 113,
+     "w": 137.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "customs shed records each"
+    },
+    {
+     "id": "b30",
+     "x": 406.3,
+     "y": 127.8,
+     "w": 148.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "cargo manifest so that late"
+    },
+    {
+     "id": "b31",
+     "x": 405.5,
+     "y": 141.6,
+     "w": 148.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "arrivals can be logged. The"
+    },
+    {
+     "id": "b32",
+     "x": 406,
+     "y": 156.2,
+     "w": 115.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "quay wall audits each"
+    },
+    {
+     "id": "b33",
+     "x": 405.7,
+     "y": 170.2,
+     "w": 137.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "mooring line so that late"
+    },
+    {
+     "id": "b34",
+     "x": 405.8,
+     "y": 183.8,
+     "w": 148.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "arrivals can be logged. The"
+    },
+    {
+     "id": "b35",
+     "x": 405.8,
+     "y": 198.8,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "fuel barge records each"
+    },
+    {
+     "id": "b36",
+     "x": 406.3,
+     "y": 212.3,
+     "w": 121,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "dredging crew once the"
+    },
+    {
+     "id": "b37",
+     "x": 405.6,
+     "y": 226.9,
+     "w": 137.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "water level is confirmed."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19",
+     "b20",
+     "b21",
+     "b22",
+     "b23",
+     "b24",
+     "b25",
+     "b26",
+     "b27",
+     "b28",
+     "b29",
+     "b30",
+     "b31",
+     "b32",
+     "b33",
+     "b34",
+     "b35",
+     "b36",
+     "b37"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [],
+    "listItems": [],
+    "tables": []
+   }
+  },
+  {
+   "id": "c2",
+   "kind": "three columns",
+   "note": "title and three columns",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 53.8,
+     "y": 24.2,
+     "w": 144,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Digest"
+    },
+    {
+     "id": "b1",
+     "x": 286.2,
+     "y": 756.1,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 15"
+    },
+    {
+     "id": "b2",
+     "x": 230,
+     "y": 69.7,
+     "w": 121,
+     "h": 22,
+     "size": 22,
+     "bold": true,
+     "text": "Port Digest"
+    },
+    {
+     "id": "b3",
+     "x": 54.3,
+     "y": 106.3,
+     "w": 143,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The quay wall signals each"
+    },
+    {
+     "id": "b4",
+     "x": 54,
+     "y": 121.1,
+     "w": 148.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "tide table after the weekly"
+    },
+    {
+     "id": "b5",
+     "x": 54.3,
+     "y": 135.4,
+     "w": 143,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "safety review. The mooring"
+    },
+    {
+     "id": "b6",
+     "x": 54.1,
+     "y": 149.4,
+     "w": 143,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "line inspects each customs"
+    },
+    {
+     "id": "b7",
+     "x": 54.5,
+     "y": 163.6,
+     "w": 121,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "shed during the second"
+    },
+    {
+     "id": "b8",
+     "x": 53.8,
+     "y": 178.4,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "spring tide. The mooring"
+    },
+    {
+     "id": "b9",
+     "x": 53.7,
+     "y": 193.2,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "line inspects each pilot"
+    },
+    {
+     "id": "b10",
+     "x": 54.3,
+     "y": 207.1,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "boat whenever the pilot"
+    },
+    {
+     "id": "b11",
+     "x": 54.4,
+     "y": 220.3,
+     "w": 148.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "requests a berth. The ferry"
+    },
+    {
+     "id": "b12",
+     "x": 54.4,
+     "y": 235.2,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "berth inspects each lock"
+    },
+    {
+     "id": "b13",
+     "x": 53.9,
+     "y": 249.6,
+     "w": 148.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "keeper once the water level"
+    },
+    {
+     "id": "b14",
+     "x": 54.1,
+     "y": 263.6,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "is confirmed. The harbor"
+    },
+    {
+     "id": "b15",
+     "x": 54.2,
+     "y": 278.6,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "gate schedules each fuel"
+    },
+    {
+     "id": "b16",
+     "x": 53.9,
+     "y": 292.1,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "barge whenever the pilot"
+    },
+    {
+     "id": "b17",
+     "x": 54.3,
+     "y": 306.1,
+     "w": 93.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "requests a berth."
+    },
+    {
+     "id": "b18",
+     "x": 230.5,
+     "y": 106.1,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The fuel barge inspects"
+    },
+    {
+     "id": "b19",
+     "x": 230.1,
+     "y": 121.2,
+     "w": 143,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each dredging crew so that"
+    },
+    {
+     "id": "b20",
+     "x": 230.2,
+     "y": 135.4,
+     "w": 110,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "late arrivals can be"
+    },
+    {
+     "id": "b21",
+     "x": 230.2,
+     "y": 148.9,
+     "w": 137.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "logged. The dredging crew"
+    },
+    {
+     "id": "b22",
+     "x": 230.1,
+     "y": 163.7,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "records each pilot boat"
+    },
+    {
+     "id": "b23",
+     "x": 229.7,
+     "y": 177.8,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "once the water level is"
+    },
+    {
+     "id": "b24",
+     "x": 229.8,
+     "y": 191.7,
+     "w": 143,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "confirmed. The harbor gate"
+    },
+    {
+     "id": "b25",
+     "x": 229.5,
+     "y": 206.3,
+     "w": 121,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "audits each tide table"
+    },
+    {
+     "id": "b26",
+     "x": 230.3,
+     "y": 220.5,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "before the morning shift"
+    },
+    {
+     "id": "b27",
+     "x": 229.5,
+     "y": 235.1,
+     "w": 143,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "begins. The cargo manifest"
+    },
+    {
+     "id": "b28",
+     "x": 230.1,
+     "y": 250.2,
+     "w": 143,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "records each dredging crew"
+    },
+    {
+     "id": "b29",
+     "x": 230.2,
+     "y": 263.6,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "before the morning shift"
+    },
+    {
+     "id": "b30",
+     "x": 230.5,
+     "y": 278.2,
+     "w": 38.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "begins."
+    },
+    {
+     "id": "b31",
+     "x": 405.7,
+     "y": 106,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The lock keeper records"
+    },
+    {
+     "id": "b32",
+     "x": 406.2,
+     "y": 120.8,
+     "w": 137.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each lock keeper once the"
+    },
+    {
+     "id": "b33",
+     "x": 406,
+     "y": 134.4,
+     "w": 137.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "water level is confirmed."
+    },
+    {
+     "id": "b34",
+     "x": 406.3,
+     "y": 149.9,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The mooring line records"
+    },
+    {
+     "id": "b35",
+     "x": 405.7,
+     "y": 164.5,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each mooring line before"
+    },
+    {
+     "id": "b36",
+     "x": 406.3,
+     "y": 178.3,
+     "w": 137.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "the morning shift begins."
+    },
+    {
+     "id": "b37",
+     "x": 406.4,
+     "y": 192.9,
+     "w": 137.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The quay wall clears each"
+    },
+    {
+     "id": "b38",
+     "x": 405.5,
+     "y": 206.4,
+     "w": 143,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "dredging crew so that late"
+    },
+    {
+     "id": "b39",
+     "x": 406.2,
+     "y": 221.5,
+     "w": 148.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "arrivals can be logged. The"
+    },
+    {
+     "id": "b40",
+     "x": 405.9,
+     "y": 234.6,
+     "w": 121,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "tide table clears each"
+    },
+    {
+     "id": "b41",
+     "x": 405.6,
+     "y": 249.9,
+     "w": 137.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "pilot boat as long as the"
+    },
+    {
+     "id": "b42",
+     "x": 405.9,
+     "y": 264.7,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "channel stays open. The"
+    },
+    {
+     "id": "b43",
+     "x": 406.3,
+     "y": 277.4,
+     "w": 126.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "harbor gate audits each"
+    },
+    {
+     "id": "b44",
+     "x": 406.3,
+     "y": 292,
+     "w": 132,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "quay wall as long as the"
+    },
+    {
+     "id": "b45",
+     "x": 405.6,
+     "y": 306.9,
+     "w": 104.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "channel stays open."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19",
+     "b20",
+     "b21",
+     "b22",
+     "b23",
+     "b24",
+     "b25",
+     "b26",
+     "b27",
+     "b28",
+     "b29",
+     "b30",
+     "b31",
+     "b32",
+     "b33",
+     "b34",
+     "b35",
+     "b36",
+     "b37",
+     "b38",
+     "b39",
+     "b40",
+     "b41",
+     "b42",
+     "b43",
+     "b44",
+     "b45"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     }
+    ],
+    "listItems": [],
+    "tables": []
+   }
+  },
+  {
+   "id": "sb1",
+   "kind": "sidebar",
+   "note": "left sidebar 170 wide, main text right",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 53.8,
+     "y": 24.2,
+     "w": 140,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Guide"
+    },
+    {
+     "id": "b1",
+     "x": 286.5,
+     "y": 755.5,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 37"
+    },
+    {
+     "id": "b2",
+     "x": 53.9,
+     "y": 70.7,
+     "w": 110,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Pilot Guide"
+    },
+    {
+     "id": "b3",
+     "x": 54.4,
+     "y": 104.7,
+     "w": 170,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "The signal lamp inspects each lock"
+    },
+    {
+     "id": "b4",
+     "x": 54.3,
+     "y": 116.7,
+     "w": 170,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "keeper whenever the pilot requests"
+    },
+    {
+     "id": "b5",
+     "x": 53.8,
+     "y": 129.5,
+     "w": 165,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "a berth. The dredging crew audits"
+    },
+    {
+     "id": "b6",
+     "x": 53.6,
+     "y": 143.8,
+     "w": 150,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "each tide table as long as the"
+    },
+    {
+     "id": "b7",
+     "x": 53.7,
+     "y": 156,
+     "w": 165,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "channel stays open. The quay wall"
+    },
+    {
+     "id": "b8",
+     "x": 54,
+     "y": 168.9,
+     "w": 165,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "audits each ferry berth after the"
+    },
+    {
+     "id": "b9",
+     "x": 54.4,
+     "y": 181.8,
+     "w": 160,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "weekly safety review. The signal"
+    },
+    {
+     "id": "b10",
+     "x": 53.8,
+     "y": 194.3,
+     "w": 145,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "lamp records each harbor gate"
+    },
+    {
+     "id": "b11",
+     "x": 53.6,
+     "y": 207.5,
+     "w": 150,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "during the second spring tide."
+    },
+    {
+     "id": "b12",
+     "x": 247.9,
+     "y": 103.5,
+     "w": 286,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The cargo manifest records each quay wall during the"
+    },
+    {
+     "id": "b13",
+     "x": 248.3,
+     "y": 119.1,
+     "w": 297,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "second spring tide. The lock keeper inspects each tide"
+    },
+    {
+     "id": "b14",
+     "x": 247.6,
+     "y": 131.9,
+     "w": 291.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "table whenever the pilot requests a berth. The signal"
+    },
+    {
+     "id": "b15",
+     "x": 248.1,
+     "y": 146.8,
+     "w": 286,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "lamp clears each harbor gate once the water level is"
+    },
+    {
+     "id": "b16",
+     "x": 247.7,
+     "y": 161.4,
+     "w": 286,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "confirmed. The mooring line clears each mooring line"
+    },
+    {
+     "id": "b17",
+     "x": 247.8,
+     "y": 175.3,
+     "w": 308,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "after the weekly safety review. The ferry berth inspects"
+    },
+    {
+     "id": "b18",
+     "x": 248.3,
+     "y": 189.5,
+     "w": 291.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each customs shed after the weekly safety review. The"
+    },
+    {
+     "id": "b19",
+     "x": 247.8,
+     "y": 204.6,
+     "w": 302.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "dredging crew schedules each ferry berth as long as the"
+    },
+    {
+     "id": "b20",
+     "x": 247.9,
+     "y": 217.9,
+     "w": 308,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "channel stays open. The cargo manifest repairs each lock"
+    },
+    {
+     "id": "b21",
+     "x": 248.4,
+     "y": 233,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "keeper once the water level is confirmed."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19",
+     "b20",
+     "b21"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     }
+    ],
+    "listItems": [],
+    "tables": []
+   }
+  },
+  {
+   "id": "sb2",
+   "kind": "sidebar",
+   "note": "right sidebar 170 wide",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 54.4,
+     "y": 23.3,
+     "w": 140,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Guide"
+    },
+    {
+     "id": "b1",
+     "x": 286.4,
+     "y": 755.9,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 16"
+    },
+    {
+     "id": "b2",
+     "x": 53.5,
+     "y": 69.9,
+     "w": 110,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Berth Guide"
+    },
+    {
+     "id": "b3",
+     "x": 54.3,
+     "y": 104.2,
+     "w": 302.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The pilot boat assigns each quay wall during the second"
+    },
+    {
+     "id": "b4",
+     "x": 53.6,
+     "y": 118.3,
+     "w": 286,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "spring tide. The signal lamp signals each pilot boat"
+    },
+    {
+     "id": "b5",
+     "x": 54.1,
+     "y": 132.7,
+     "w": 297,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "after the weekly safety review. The harbor gate audits"
+    },
+    {
+     "id": "b6",
+     "x": 53.8,
+     "y": 147.4,
+     "w": 275,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each tide table during the second spring tide. The"
+    },
+    {
+     "id": "b7",
+     "x": 54.3,
+     "y": 161.6,
+     "w": 286,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "signal lamp clears each harbor gate after the weekly"
+    },
+    {
+     "id": "b8",
+     "x": 53.8,
+     "y": 175.5,
+     "w": 308,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "safety review. The fuel barge assigns each dredging crew"
+    },
+    {
+     "id": "b9",
+     "x": 53.6,
+     "y": 190.3,
+     "w": 280.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "so that late arrivals can be logged. The tide table"
+    },
+    {
+     "id": "b10",
+     "x": 54.1,
+     "y": 204.6,
+     "w": 280.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "closes each fuel barge so that late arrivals can be"
+    },
+    {
+     "id": "b11",
+     "x": 54.2,
+     "y": 219,
+     "w": 286,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "logged. The tide table repairs each dredging crew as"
+    },
+    {
+     "id": "b12",
+     "x": 54.2,
+     "y": 233,
+     "w": 170.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "long as the channel stays open."
+    },
+    {
+     "id": "b13",
+     "x": 388.3,
+     "y": 104.3,
+     "w": 150,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "The harbor gate schedules each"
+    },
+    {
+     "id": "b14",
+     "x": 387.7,
+     "y": 116.9,
+     "w": 170,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "quay wall during the second spring"
+    },
+    {
+     "id": "b15",
+     "x": 388,
+     "y": 129.2,
+     "w": 170,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "tide. The signal lamp signals each"
+    },
+    {
+     "id": "b16",
+     "x": 388.2,
+     "y": 143.1,
+     "w": 140,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "tide table during the second"
+    },
+    {
+     "id": "b17",
+     "x": 388.3,
+     "y": 156,
+     "w": 145,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "spring tide. The customs shed"
+    },
+    {
+     "id": "b18",
+     "x": 388.4,
+     "y": 169.5,
+     "w": 165,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "signals each mooring line as long"
+    },
+    {
+     "id": "b19",
+     "x": 387.9,
+     "y": 182.7,
+     "w": 150,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "as the channel stays open. The"
+    },
+    {
+     "id": "b20",
+     "x": 388.2,
+     "y": 194.7,
+     "w": 170,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "fuel barge reports each tide table"
+    },
+    {
+     "id": "b21",
+     "x": 387.7,
+     "y": 208.5,
+     "w": 140,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "so that late arrivals can be"
+    },
+    {
+     "id": "b22",
+     "x": 387.8,
+     "y": 220.6,
+     "w": 35,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "logged."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19",
+     "b20",
+     "b21",
+     "b22"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     }
+    ],
+    "listItems": [],
+    "tables": []
+   }
+  },
+  {
+   "id": "sb3",
+   "kind": "sidebar",
+   "note": "left sidebar with a short list",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 54.3,
+     "y": 23.3,
+     "w": 140,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Guide"
+    },
+    {
+     "id": "b1",
+     "x": 286.4,
+     "y": 755.9,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 28"
+    },
+    {
+     "id": "b2",
+     "x": 54.1,
+     "y": 69.8,
+     "w": 100,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Crew Guide"
+    },
+    {
+     "id": "b3",
+     "x": 53.8,
+     "y": 103.7,
+     "w": 52,
+     "h": 13,
+     "size": 13,
+     "bold": true,
+     "text": "Contacts"
+    },
+    {
+     "id": "b4",
+     "x": 54,
+     "y": 129.4,
+     "w": 150,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "• The harbor gate records each"
+    },
+    {
+     "id": "b5",
+     "x": 68,
+     "y": 142.5,
+     "w": 140,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "fuel barge during the second"
+    },
+    {
+     "id": "b6",
+     "x": 68.4,
+     "y": 155.5,
+     "w": 60,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "spring tide."
+    },
+    {
+     "id": "b7",
+     "x": 53.6,
+     "y": 170.6,
+     "w": 150,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "• The lock keeper assigns each"
+    },
+    {
+     "id": "b8",
+     "x": 67.9,
+     "y": 183.5,
+     "w": 155,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "customs shed whenever the pilot"
+    },
+    {
+     "id": "b9",
+     "x": 67.6,
+     "y": 196.7,
+     "w": 85,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "requests a berth."
+    },
+    {
+     "id": "b10",
+     "x": 247.8,
+     "y": 104.8,
+     "w": 280.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The ferry berth assigns each quay wall so that late"
+    },
+    {
+     "id": "b11",
+     "x": 248.1,
+     "y": 117.7,
+     "w": 286,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "arrivals can be logged. The signal lamp assigns each"
+    },
+    {
+     "id": "b12",
+     "x": 247.8,
+     "y": 132.3,
+     "w": 302.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "ferry berth once the water level is confirmed. The fuel"
+    },
+    {
+     "id": "b13",
+     "x": 248.3,
+     "y": 146.3,
+     "w": 308,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "barge schedules each lock keeper once the water level is"
+    },
+    {
+     "id": "b14",
+     "x": 248,
+     "y": 161.6,
+     "w": 308,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "confirmed. The cargo manifest schedules each lock keeper"
+    },
+    {
+     "id": "b15",
+     "x": 247.6,
+     "y": 175.7,
+     "w": 280.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "so that late arrivals can be logged. The tide table"
+    },
+    {
+     "id": "b16",
+     "x": 247.7,
+     "y": 189.7,
+     "w": 253,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "clears each fuel barge once the water level is"
+    },
+    {
+     "id": "b17",
+     "x": 247.6,
+     "y": 204.2,
+     "w": 275,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "confirmed. The mooring line clears each pilot boat"
+    },
+    {
+     "id": "b18",
+     "x": 248.3,
+     "y": 219.1,
+     "w": 198,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "whenever the pilot requests a berth."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     },
+     {
+      "id": "b3",
+      "level": 2
+     }
+    ],
+    "listItems": [
+     "b4",
+     "b7"
+    ],
+    "tables": []
+   }
+  },
+  {
+   "id": "tb1",
+   "kind": "table",
+   "note": "4-column table under a paragraph",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 53.8,
+     "y": 23.6,
+     "w": 144,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Tables"
+    },
+    {
+     "id": "b1",
+     "x": 286.1,
+     "y": 756.2,
+     "w": 24,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 3"
+    },
+    {
+     "id": "b2",
+     "x": 53.8,
+     "y": 70,
+     "w": 100,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Tide Table"
+    },
+    {
+     "id": "b3",
+     "x": 54.3,
+     "y": 104.8,
+     "w": 478.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The quay wall schedules each mooring line whenever the pilot requests a berth. The fuel"
+    },
+    {
+     "id": "b4",
+     "x": 54,
+     "y": 119.1,
+     "w": 341,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "barge reports each harbor gate after the weekly safety review."
+    },
+    {
+     "id": "b5",
+     "x": 53.8,
+     "y": 141,
+     "w": 15,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Day"
+    },
+    {
+     "id": "b6",
+     "x": 189.9,
+     "y": 140.2,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "High"
+    },
+    {
+     "id": "b7",
+     "x": 319.6,
+     "y": 140.1,
+     "w": 15,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Low"
+    },
+    {
+     "id": "b8",
+     "x": 440.4,
+     "y": 140.5,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Range"
+    },
+    {
+     "id": "b9",
+     "x": 53.6,
+     "y": 158.2,
+     "w": 15,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Mon"
+    },
+    {
+     "id": "b10",
+     "x": 189.9,
+     "y": 157.9,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "4.2 m"
+    },
+    {
+     "id": "b11",
+     "x": 320.3,
+     "y": 157.8,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "0.6 m"
+    },
+    {
+     "id": "b12",
+     "x": 439.7,
+     "y": 158.4,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "3.6 m"
+    },
+    {
+     "id": "b13",
+     "x": 54.4,
+     "y": 175,
+     "w": 15,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Tue"
+    },
+    {
+     "id": "b14",
+     "x": 189.6,
+     "y": 174.2,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "4.4 m"
+    },
+    {
+     "id": "b15",
+     "x": 319.9,
+     "y": 174.7,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "0.5 m"
+    },
+    {
+     "id": "b16",
+     "x": 440.1,
+     "y": 175,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "3.9 m"
+    },
+    {
+     "id": "b17",
+     "x": 53.7,
+     "y": 191.1,
+     "w": 15,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Wed"
+    },
+    {
+     "id": "b18",
+     "x": 189.5,
+     "y": 192.4,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "4.1 m"
+    },
+    {
+     "id": "b19",
+     "x": 320,
+     "y": 191.4,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "0.7 m"
+    },
+    {
+     "id": "b20",
+     "x": 439.8,
+     "y": 191.8,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "3.4 m"
+    },
+    {
+     "id": "b21",
+     "x": 53.6,
+     "y": 208.1,
+     "w": 15,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Thu"
+    },
+    {
+     "id": "b22",
+     "x": 190.3,
+     "y": 208.6,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "3.9 m"
+    },
+    {
+     "id": "b23",
+     "x": 319.9,
+     "y": 209.1,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "0.9 m"
+    },
+    {
+     "id": "b24",
+     "x": 440.3,
+     "y": 207.8,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "3.0 m"
+    },
+    {
+     "id": "b25",
+     "x": 53.7,
+     "y": 234.3,
+     "w": 473,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The tide table signals each signal lamp after the weekly safety review. The fuel barge"
+    },
+    {
+     "id": "b26",
+     "x": 53.6,
+     "y": 248,
+     "w": 324.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "clears each tide table whenever the pilot requests a berth."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19",
+     "b20",
+     "b21",
+     "b22",
+     "b23",
+     "b24",
+     "b25",
+     "b26"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     }
+    ],
+    "listItems": [],
+    "tables": [
+     {
+      "cells": [
+       {
+        "id": "b5",
+        "r": 0,
+        "c": 0
+       },
+       {
+        "id": "b6",
+        "r": 0,
+        "c": 1
+       },
+       {
+        "id": "b7",
+        "r": 0,
+        "c": 2
+       },
+       {
+        "id": "b8",
+        "r": 0,
+        "c": 3
+       },
+       {
+        "id": "b9",
+        "r": 1,
+        "c": 0
+       },
+       {
+        "id": "b10",
+        "r": 1,
+        "c": 1
+       },
+       {
+        "id": "b11",
+        "r": 1,
+        "c": 2
+       },
+       {
+        "id": "b12",
+        "r": 1,
+        "c": 3
+       },
+       {
+        "id": "b13",
+        "r": 2,
+        "c": 0
+       },
+       {
+        "id": "b14",
+        "r": 2,
+        "c": 1
+       },
+       {
+        "id": "b15",
+        "r": 2,
+        "c": 2
+       },
+       {
+        "id": "b16",
+        "r": 2,
+        "c": 3
+       },
+       {
+        "id": "b17",
+        "r": 3,
+        "c": 0
+       },
+       {
+        "id": "b18",
+        "r": 3,
+        "c": 1
+       },
+       {
+        "id": "b19",
+        "r": 3,
+        "c": 2
+       },
+       {
+        "id": "b20",
+        "r": 3,
+        "c": 3
+       },
+       {
+        "id": "b21",
+        "r": 4,
+        "c": 0
+       },
+       {
+        "id": "b22",
+        "r": 4,
+        "c": 1
+       },
+       {
+        "id": "b23",
+        "r": 4,
+        "c": 2
+       },
+       {
+        "id": "b24",
+        "r": 4,
+        "c": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "tb2",
+   "kind": "table",
+   "note": "3-column table between paragraphs",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 54.1,
+     "y": 60.2,
+     "w": 100,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Berth Fees"
+    },
+    {
+     "id": "b1",
+     "x": 54.4,
+     "y": 94,
+     "w": 456.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The mooring line assigns each mooring line whenever the pilot requests a berth. The"
+    },
+    {
+     "id": "b2",
+     "x": 54.3,
+     "y": 108.3,
+     "w": 407,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "dredging crew records each tide table whenever the pilot requests a berth."
+    },
+    {
+     "id": "b3",
+     "x": 53.9,
+     "y": 130.2,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Class"
+    },
+    {
+     "id": "b4",
+     "x": 219.9,
+     "y": 129.8,
+     "w": 30,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Length"
+    },
+    {
+     "id": "b5",
+     "x": 379.6,
+     "y": 130.2,
+     "w": 15,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Fee"
+    },
+    {
+     "id": "b6",
+     "x": 54.4,
+     "y": 147.1,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Small"
+    },
+    {
+     "id": "b7",
+     "x": 219.9,
+     "y": 147.5,
+     "w": 35,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "to 12 m"
+    },
+    {
+     "id": "b8",
+     "x": 379.8,
+     "y": 147,
+     "w": 10,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "40"
+    },
+    {
+     "id": "b9",
+     "x": 53.6,
+     "y": 164.6,
+     "w": 30,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Medium"
+    },
+    {
+     "id": "b10",
+     "x": 219.8,
+     "y": 164,
+     "w": 35,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "to 30 m"
+    },
+    {
+     "id": "b11",
+     "x": 379.6,
+     "y": 164.7,
+     "w": 10,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "95"
+    },
+    {
+     "id": "b12",
+     "x": 54.1,
+     "y": 181.9,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Large"
+    },
+    {
+     "id": "b13",
+     "x": 219.7,
+     "y": 181.3,
+     "w": 35,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "to 60 m"
+    },
+    {
+     "id": "b14",
+     "x": 380.5,
+     "y": 181.5,
+     "w": 15,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "210"
+    },
+    {
+     "id": "b15",
+     "x": 53.7,
+     "y": 206.1,
+     "w": 37.5,
+     "h": 15,
+     "size": 15,
+     "bold": true,
+     "text": "Notes"
+    },
+    {
+     "id": "b16",
+     "x": 53.7,
+     "y": 234.4,
+     "w": 495,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The cargo manifest clears each pilot boat before the morning shift begins. The ferry berth"
+    },
+    {
+     "id": "b17",
+     "x": 54.2,
+     "y": 248.6,
+     "w": 473,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "signals each fuel barge whenever the pilot requests a berth. The quay wall closes each"
+    },
+    {
+     "id": "b18",
+     "x": 53.6,
+     "y": 262.5,
+     "w": 264,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "signal lamp whenever the pilot requests a berth."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b0",
+     "b1",
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18"
+    ],
+    "furniture": [],
+    "headings": [
+     {
+      "id": "b0",
+      "level": 1
+     },
+     {
+      "id": "b15",
+      "level": 2
+     }
+    ],
+    "listItems": [],
+    "tables": [
+     {
+      "cells": [
+       {
+        "id": "b3",
+        "r": 0,
+        "c": 0
+       },
+       {
+        "id": "b4",
+        "r": 0,
+        "c": 1
+       },
+       {
+        "id": "b5",
+        "r": 0,
+        "c": 2
+       },
+       {
+        "id": "b6",
+        "r": 1,
+        "c": 0
+       },
+       {
+        "id": "b7",
+        "r": 1,
+        "c": 1
+       },
+       {
+        "id": "b8",
+        "r": 1,
+        "c": 2
+       },
+       {
+        "id": "b9",
+        "r": 2,
+        "c": 0
+       },
+       {
+        "id": "b10",
+        "r": 2,
+        "c": 1
+       },
+       {
+        "id": "b11",
+        "r": 2,
+        "c": 2
+       },
+       {
+        "id": "b12",
+        "r": 3,
+        "c": 0
+       },
+       {
+        "id": "b13",
+        "r": 3,
+        "c": 1
+       },
+       {
+        "id": "b14",
+        "r": 3,
+        "c": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "tb3",
+   "kind": "table",
+   "note": "table with empty cells",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 53.9,
+     "y": 23.7,
+     "w": 144,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Ledger"
+    },
+    {
+     "id": "b1",
+     "x": 285.6,
+     "y": 755.2,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 12"
+    },
+    {
+     "id": "b2",
+     "x": 54.3,
+     "y": 70.7,
+     "w": 60,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Ledger"
+    },
+    {
+     "id": "b3",
+     "x": 53.9,
+     "y": 104,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Item"
+    },
+    {
+     "id": "b4",
+     "x": 180.1,
+     "y": 104.3,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Count"
+    },
+    {
+     "id": "b5",
+     "x": 289.9,
+     "y": 104.2,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Unit"
+    },
+    {
+     "id": "b6",
+     "x": 399.8,
+     "y": 103.8,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Note"
+    },
+    {
+     "id": "b7",
+     "x": 53.9,
+     "y": 121.4,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Rope"
+    },
+    {
+     "id": "b8",
+     "x": 180,
+     "y": 120.6,
+     "w": 10,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "12"
+    },
+    {
+     "id": "b9",
+     "x": 289.6,
+     "y": 121.5,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "coil"
+    },
+    {
+     "id": "b10",
+     "x": 53.6,
+     "y": 138.5,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Lamps"
+    },
+    {
+     "id": "b11",
+     "x": 290.2,
+     "y": 137.3,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "each"
+    },
+    {
+     "id": "b12",
+     "x": 400.2,
+     "y": 138.4,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "spare"
+    },
+    {
+     "id": "b13",
+     "x": 54.4,
+     "y": 155.3,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Buoys"
+    },
+    {
+     "id": "b14",
+     "x": 180,
+     "y": 154.8,
+     "w": 5,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "7"
+    },
+    {
+     "id": "b15",
+     "x": 400.2,
+     "y": 155.1,
+     "w": 15,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "red"
+    },
+    {
+     "id": "b16",
+     "x": 54.1,
+     "y": 172.8,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Chain"
+    },
+    {
+     "id": "b17",
+     "x": 180.3,
+     "y": 171.7,
+     "w": 10,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "30"
+    },
+    {
+     "id": "b18",
+     "x": 289.5,
+     "y": 172.5,
+     "w": 5,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "m"
+    },
+    {
+     "id": "b19",
+     "x": 400.2,
+     "y": 172.2,
+     "w": 30,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "tested"
+    },
+    {
+     "id": "b20",
+     "x": 53.9,
+     "y": 196.9,
+     "w": 500.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The quay wall reports each pilot boat before the morning shift begins. The quay wall clears"
+    },
+    {
+     "id": "b21",
+     "x": 54.3,
+     "y": 211.5,
+     "w": 473,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each cargo manifest after the weekly safety review. The fuel barge schedules each fuel"
+    },
+    {
+     "id": "b22",
+     "x": 54,
+     "y": 226.1,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "barge as long as the channel stays open."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19",
+     "b20",
+     "b21",
+     "b22"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     }
+    ],
+    "listItems": [],
+    "tables": [
+     {
+      "cells": [
+       {
+        "id": "b3",
+        "r": 0,
+        "c": 0
+       },
+       {
+        "id": "b4",
+        "r": 0,
+        "c": 1
+       },
+       {
+        "id": "b5",
+        "r": 0,
+        "c": 2
+       },
+       {
+        "id": "b6",
+        "r": 0,
+        "c": 3
+       },
+       {
+        "id": "b7",
+        "r": 1,
+        "c": 0
+       },
+       {
+        "id": "b8",
+        "r": 1,
+        "c": 1
+       },
+       {
+        "id": "b9",
+        "r": 1,
+        "c": 2
+       },
+       {
+        "id": "b10",
+        "r": 2,
+        "c": 0
+       },
+       {
+        "id": "b11",
+        "r": 2,
+        "c": 2
+       },
+       {
+        "id": "b12",
+        "r": 2,
+        "c": 3
+       },
+       {
+        "id": "b13",
+        "r": 3,
+        "c": 0
+       },
+       {
+        "id": "b14",
+        "r": 3,
+        "c": 1
+       },
+       {
+        "id": "b15",
+        "r": 3,
+        "c": 3
+       },
+       {
+        "id": "b16",
+        "r": 4,
+        "c": 0
+       },
+       {
+        "id": "b17",
+        "r": 4,
+        "c": 1
+       },
+       {
+        "id": "b18",
+        "r": 4,
+        "c": 2
+       },
+       {
+        "id": "b19",
+        "r": 4,
+        "c": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "tb4",
+   "kind": "table",
+   "note": "two tables with prose between",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 54.2,
+     "y": 59.6,
+     "w": 110,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Duty Roster"
+    },
+    {
+     "id": "b1",
+     "x": 53.5,
+     "y": 93.5,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Shift"
+    },
+    {
+     "id": "b2",
+     "x": 200.2,
+     "y": 93.9,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Lead"
+    },
+    {
+     "id": "b3",
+     "x": 339.8,
+     "y": 93.8,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Crew"
+    },
+    {
+     "id": "b4",
+     "x": 54.2,
+     "y": 110.9,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Early"
+    },
+    {
+     "id": "b5",
+     "x": 199.6,
+     "y": 111.8,
+     "w": 15,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Rao"
+    },
+    {
+     "id": "b6",
+     "x": 339.8,
+     "y": 110.3,
+     "w": 5,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "4"
+    },
+    {
+     "id": "b7",
+     "x": 54.1,
+     "y": 128.3,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Late"
+    },
+    {
+     "id": "b8",
+     "x": 200.3,
+     "y": 128.2,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Iyer"
+    },
+    {
+     "id": "b9",
+     "x": 339.6,
+     "y": 128,
+     "w": 5,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "3"
+    },
+    {
+     "id": "b10",
+     "x": 53.6,
+     "y": 145.7,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Night"
+    },
+    {
+     "id": "b11",
+     "x": 200.1,
+     "y": 145,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Shah"
+    },
+    {
+     "id": "b12",
+     "x": 340.2,
+     "y": 145.3,
+     "w": 5,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "2"
+    },
+    {
+     "id": "b13",
+     "x": 54.2,
+     "y": 169.9,
+     "w": 484,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The dredging crew clears each lock keeper during the second spring tide. The signal lamp"
+    },
+    {
+     "id": "b14",
+     "x": 53.9,
+     "y": 183.7,
+     "w": 324.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "signals each harbor gate as long as the channel stays open."
+    },
+    {
+     "id": "b15",
+     "x": 53.8,
+     "y": 206.6,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Gate"
+    },
+    {
+     "id": "b16",
+     "x": 199.8,
+     "y": 206.2,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Open"
+    },
+    {
+     "id": "b17",
+     "x": 340.5,
+     "y": 206,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Close"
+    },
+    {
+     "id": "b18",
+     "x": 53.9,
+     "y": 223.8,
+     "w": 5,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "A"
+    },
+    {
+     "id": "b19",
+     "x": 199.6,
+     "y": 224.3,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "06:00"
+    },
+    {
+     "id": "b20",
+     "x": 340.2,
+     "y": 223.8,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "18:00"
+    },
+    {
+     "id": "b21",
+     "x": 53.7,
+     "y": 241.4,
+     "w": 5,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "B"
+    },
+    {
+     "id": "b22",
+     "x": 199.8,
+     "y": 241,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "07:00"
+    },
+    {
+     "id": "b23",
+     "x": 340.1,
+     "y": 240.7,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "19:00"
+    },
+    {
+     "id": "b24",
+     "x": 53.6,
+     "y": 258,
+     "w": 5,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "C"
+    },
+    {
+     "id": "b25",
+     "x": 199.7,
+     "y": 257.2,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "08:00"
+    },
+    {
+     "id": "b26",
+     "x": 340.2,
+     "y": 257.7,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "20:00"
+    }
+   ],
+   "gold": {
+    "order": [
+     "b0",
+     "b1",
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19",
+     "b20",
+     "b21",
+     "b22",
+     "b23",
+     "b24",
+     "b25",
+     "b26"
+    ],
+    "furniture": [],
+    "headings": [
+     {
+      "id": "b0",
+      "level": 1
+     }
+    ],
+    "listItems": [],
+    "tables": [
+     {
+      "cells": [
+       {
+        "id": "b1",
+        "r": 0,
+        "c": 0
+       },
+       {
+        "id": "b2",
+        "r": 0,
+        "c": 1
+       },
+       {
+        "id": "b3",
+        "r": 0,
+        "c": 2
+       },
+       {
+        "id": "b4",
+        "r": 1,
+        "c": 0
+       },
+       {
+        "id": "b5",
+        "r": 1,
+        "c": 1
+       },
+       {
+        "id": "b6",
+        "r": 1,
+        "c": 2
+       },
+       {
+        "id": "b7",
+        "r": 2,
+        "c": 0
+       },
+       {
+        "id": "b8",
+        "r": 2,
+        "c": 1
+       },
+       {
+        "id": "b9",
+        "r": 2,
+        "c": 2
+       },
+       {
+        "id": "b10",
+        "r": 3,
+        "c": 0
+       },
+       {
+        "id": "b11",
+        "r": 3,
+        "c": 1
+       },
+       {
+        "id": "b12",
+        "r": 3,
+        "c": 2
+       }
+      ]
+     },
+     {
+      "cells": [
+       {
+        "id": "b15",
+        "r": 0,
+        "c": 0
+       },
+       {
+        "id": "b16",
+        "r": 0,
+        "c": 1
+       },
+       {
+        "id": "b17",
+        "r": 0,
+        "c": 2
+       },
+       {
+        "id": "b18",
+        "r": 1,
+        "c": 0
+       },
+       {
+        "id": "b19",
+        "r": 1,
+        "c": 1
+       },
+       {
+        "id": "b20",
+        "r": 1,
+        "c": 2
+       },
+       {
+        "id": "b21",
+        "r": 2,
+        "c": 0
+       },
+       {
+        "id": "b22",
+        "r": 2,
+        "c": 1
+       },
+       {
+        "id": "b23",
+        "r": 2,
+        "c": 2
+       },
+       {
+        "id": "b24",
+        "r": 3,
+        "c": 0
+       },
+       {
+        "id": "b25",
+        "r": 3,
+        "c": 1
+       },
+       {
+        "id": "b26",
+        "r": 3,
+        "c": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "m1",
+   "kind": "mixed",
+   "note": "table inside the left column, prose in the right",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 54,
+     "y": 24.6,
+     "w": 140,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Mixed"
+    },
+    {
+     "id": "b1",
+     "x": 286.2,
+     "y": 755.2,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 22"
+    },
+    {
+     "id": "b2",
+     "x": 200.3,
+     "y": 69.4,
+     "w": 150,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Dock Statistics"
+    },
+    {
+     "id": "b3",
+     "x": 54.2,
+     "y": 104.2,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The customs shed audits each customs shed"
+    },
+    {
+     "id": "b4",
+     "x": 53.6,
+     "y": 118.7,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "after the weekly safety review. The ferry"
+    },
+    {
+     "id": "b5",
+     "x": 54,
+     "y": 132.2,
+     "w": 214.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "berth reports each quay wall during the"
+    },
+    {
+     "id": "b6",
+     "x": 54.3,
+     "y": 146.9,
+     "w": 104.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "second spring tide."
+    },
+    {
+     "id": "b7",
+     "x": 53.5,
+     "y": 168.4,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Dock"
+    },
+    {
+     "id": "b8",
+     "x": 144.5,
+     "y": 169.7,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Boats"
+    },
+    {
+     "id": "b9",
+     "x": 224.4,
+     "y": 169.1,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Idle"
+    },
+    {
+     "id": "b10",
+     "x": 53.9,
+     "y": 185.6,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "North"
+    },
+    {
+     "id": "b11",
+     "x": 143.7,
+     "y": 186.1,
+     "w": 10,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "14"
+    },
+    {
+     "id": "b12",
+     "x": 223.8,
+     "y": 185.7,
+     "w": 5,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "2"
+    },
+    {
+     "id": "b13",
+     "x": 54.5,
+     "y": 203.6,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "South"
+    },
+    {
+     "id": "b14",
+     "x": 144.3,
+     "y": 203.9,
+     "w": 5,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "9"
+    },
+    {
+     "id": "b15",
+     "x": 224.3,
+     "y": 202.8,
+     "w": 5,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "4"
+    },
+    {
+     "id": "b16",
+     "x": 54.2,
+     "y": 220.9,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "East"
+    },
+    {
+     "id": "b17",
+     "x": 144.3,
+     "y": 221,
+     "w": 10,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "11"
+    },
+    {
+     "id": "b18",
+     "x": 224.3,
+     "y": 220.6,
+     "w": 5,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "1"
+    },
+    {
+     "id": "b19",
+     "x": 54,
+     "y": 245.3,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The fuel barge reports each cargo manifest"
+    },
+    {
+     "id": "b20",
+     "x": 53.8,
+     "y": 258.8,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "after the weekly safety review. The ferry"
+    },
+    {
+     "id": "b21",
+     "x": 54,
+     "y": 273.6,
+     "w": 214.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "berth signals each signal lamp once the"
+    },
+    {
+     "id": "b22",
+     "x": 53.8,
+     "y": 288.9,
+     "w": 137.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "water level is confirmed."
+    },
+    {
+     "id": "b23",
+     "x": 317.8,
+     "y": 104.3,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The harbor gate reports each cargo manifest"
+    },
+    {
+     "id": "b24",
+     "x": 318.5,
+     "y": 119,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "after the weekly safety review. The ferry"
+    },
+    {
+     "id": "b25",
+     "x": 317.9,
+     "y": 132.2,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "berth schedules each tide table as long as"
+    },
+    {
+     "id": "b26",
+     "x": 317.8,
+     "y": 147.4,
+     "w": 214.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "the channel stays open. The ferry berth"
+    },
+    {
+     "id": "b27",
+     "x": 318,
+     "y": 161.4,
+     "w": 203.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "inspects each customs shed during the"
+    },
+    {
+     "id": "b28",
+     "x": 317.8,
+     "y": 175.5,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "second spring tide. The harbor gate repairs"
+    },
+    {
+     "id": "b29",
+     "x": 317.6,
+     "y": 190.1,
+     "w": 192.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each ferry berth whenever the pilot"
+    },
+    {
+     "id": "b30",
+     "x": 318.3,
+     "y": 203.4,
+     "w": 192.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "requests a berth. The dredging crew"
+    },
+    {
+     "id": "b31",
+     "x": 317.6,
+     "y": 217.6,
+     "w": 214.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "inspects each fuel barge as long as the"
+    },
+    {
+     "id": "b32",
+     "x": 318,
+     "y": 232.6,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "channel stays open. The quay wall reports"
+    },
+    {
+     "id": "b33",
+     "x": 318.1,
+     "y": 246.7,
+     "w": 192.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each signal lamp whenever the pilot"
+    },
+    {
+     "id": "b34",
+     "x": 318.5,
+     "y": 261.3,
+     "w": 187,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "requests a berth. The mooring line"
+    },
+    {
+     "id": "b35",
+     "x": 317.6,
+     "y": 275.1,
+     "w": 203.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "schedules each signal lamp during the"
+    },
+    {
+     "id": "b36",
+     "x": 318.5,
+     "y": 290.1,
+     "w": 104.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "second spring tide."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19",
+     "b20",
+     "b21",
+     "b22",
+     "b23",
+     "b24",
+     "b25",
+     "b26",
+     "b27",
+     "b28",
+     "b29",
+     "b30",
+     "b31",
+     "b32",
+     "b33",
+     "b34",
+     "b35",
+     "b36"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     }
+    ],
+    "listItems": [],
+    "tables": [
+     {
+      "cells": [
+       {
+        "id": "b7",
+        "r": 0,
+        "c": 0
+       },
+       {
+        "id": "b8",
+        "r": 0,
+        "c": 1
+       },
+       {
+        "id": "b9",
+        "r": 0,
+        "c": 2
+       },
+       {
+        "id": "b10",
+        "r": 1,
+        "c": 0
+       },
+       {
+        "id": "b11",
+        "r": 1,
+        "c": 1
+       },
+       {
+        "id": "b12",
+        "r": 1,
+        "c": 2
+       },
+       {
+        "id": "b13",
+        "r": 2,
+        "c": 0
+       },
+       {
+        "id": "b14",
+        "r": 2,
+        "c": 1
+       },
+       {
+        "id": "b15",
+        "r": 2,
+        "c": 2
+       },
+       {
+        "id": "b16",
+        "r": 3,
+        "c": 0
+       },
+       {
+        "id": "b17",
+        "r": 3,
+        "c": 1
+       },
+       {
+        "id": "b18",
+        "r": 3,
+        "c": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "m2",
+   "kind": "mixed",
+   "note": "two columns, then a full-width list",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 54.2,
+     "y": 24.5,
+     "w": 140,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Mixed"
+    },
+    {
+     "id": "b1",
+     "x": 286,
+     "y": 756.6,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 18"
+    },
+    {
+     "id": "b2",
+     "x": 53.9,
+     "y": 69.3,
+     "w": 120,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Harbor Rules"
+    },
+    {
+     "id": "b3",
+     "x": 53.8,
+     "y": 104.1,
+     "w": 231,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The customs shed repairs each quay wall as"
+    },
+    {
+     "id": "b4",
+     "x": 53.7,
+     "y": 118.9,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "long as the channel stays open. The fuel"
+    },
+    {
+     "id": "b5",
+     "x": 54.4,
+     "y": 133,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "barge records each mooring line whenever"
+    },
+    {
+     "id": "b6",
+     "x": 54.4,
+     "y": 147.1,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "the pilot requests a berth. The dredging"
+    },
+    {
+     "id": "b7",
+     "x": 54.5,
+     "y": 161.4,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "crew reports each mooring line after the"
+    },
+    {
+     "id": "b8",
+     "x": 53.8,
+     "y": 176.2,
+     "w": 115.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "weekly safety review."
+    },
+    {
+     "id": "b9",
+     "x": 318.3,
+     "y": 104.8,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The harbor gate schedules each mooring line"
+    },
+    {
+     "id": "b10",
+     "x": 317.6,
+     "y": 118.3,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "whenever the pilot requests a berth. The"
+    },
+    {
+     "id": "b11",
+     "x": 317.6,
+     "y": 133.3,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "customs shed assigns each fuel barge before"
+    },
+    {
+     "id": "b12",
+     "x": 318.3,
+     "y": 147.5,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "the morning shift begins. The signal lamp"
+    },
+    {
+     "id": "b13",
+     "x": 318.3,
+     "y": 160.4,
+     "w": 209,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "repairs each pilot boat once the water"
+    },
+    {
+     "id": "b14",
+     "x": 317.5,
+     "y": 175.7,
+     "w": 104.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "level is confirmed."
+    },
+    {
+     "id": "b15",
+     "x": 53.5,
+     "y": 203.4,
+     "w": 97.5,
+     "h": 15,
+     "size": 15,
+     "bold": true,
+     "text": "Required Gear"
+    },
+    {
+     "id": "b16",
+     "x": 54.1,
+     "y": 231.8,
+     "w": 412.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "• The ferry berth assigns each lock keeper before the morning shift begins."
+    },
+    {
+     "id": "b17",
+     "x": 53.9,
+     "y": 247.5,
+     "w": 440,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "• The lock keeper audits each dredging crew whenever the pilot requests a berth."
+    },
+    {
+     "id": "b18",
+     "x": 54,
+     "y": 263.3,
+     "w": 451,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "• The cargo manifest repairs each ferry berth so that late arrivals can be logged."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     },
+     {
+      "id": "b15",
+      "level": 2
+     }
+    ],
+    "listItems": [
+     "b16",
+     "b17",
+     "b18"
+    ],
+    "tables": []
+   }
+  },
+  {
+   "id": "m3",
+   "kind": "mixed",
+   "note": "three heading levels, a list and a table",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 53.5,
+     "y": 24.2,
+     "w": 144,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Manual"
+    },
+    {
+     "id": "b1",
+     "x": 285.8,
+     "y": 755.3,
+     "w": 24,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 9"
+    },
+    {
+     "id": "b2",
+     "x": 53.9,
+     "y": 69.3,
+     "w": 121,
+     "h": 22,
+     "size": 22,
+     "bold": true,
+     "text": "Lock Manual"
+    },
+    {
+     "id": "b3",
+     "x": 53.8,
+     "y": 107.4,
+     "w": 72,
+     "h": 16,
+     "size": 16,
+     "bold": true,
+     "text": "Operation"
+    },
+    {
+     "id": "b4",
+     "x": 53.7,
+     "y": 135.8,
+     "w": 484,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The signal lamp records each fuel barge so that late arrivals can be logged. The mooring"
+    },
+    {
+     "id": "b5",
+     "x": 53.6,
+     "y": 149,
+     "w": 363,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "line assigns each signal lamp whenever the pilot requests a berth."
+    },
+    {
+     "id": "b6",
+     "x": 54,
+     "y": 171.2,
+     "w": 78,
+     "h": 13,
+     "size": 13,
+     "bold": true,
+     "text": "Daily checks"
+    },
+    {
+     "id": "b7",
+     "x": 54.3,
+     "y": 197.2,
+     "w": 440,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "• The dredging crew schedules each tide table as long as the channel stays open."
+    },
+    {
+     "id": "b8",
+     "x": 54.2,
+     "y": 213.9,
+     "w": 445.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "• The cargo manifest schedules each tide table as long as the channel stays open."
+    },
+    {
+     "id": "b9",
+     "x": 54,
+     "y": 236.3,
+     "w": 48,
+     "h": 16,
+     "size": 16,
+     "bold": true,
+     "text": "Limits"
+    },
+    {
+     "id": "b10",
+     "x": 54.3,
+     "y": 264.9,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Gate"
+    },
+    {
+     "id": "b11",
+     "x": 200.3,
+     "y": 263.6,
+     "w": 20,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Load"
+    },
+    {
+     "id": "b12",
+     "x": 339.9,
+     "y": 264.2,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": true,
+     "text": "Cycle"
+    },
+    {
+     "id": "b13",
+     "x": 54,
+     "y": 281.4,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Inner"
+    },
+    {
+     "id": "b14",
+     "x": 199.6,
+     "y": 281.3,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "800 t"
+    },
+    {
+     "id": "b15",
+     "x": 339.6,
+     "y": 281.1,
+     "w": 30,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "12 min"
+    },
+    {
+     "id": "b16",
+     "x": 53.8,
+     "y": 297.7,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Outer"
+    },
+    {
+     "id": "b17",
+     "x": 200.1,
+     "y": 297.8,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "950 t"
+    },
+    {
+     "id": "b18",
+     "x": 339.8,
+     "y": 298.3,
+     "w": 30,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "14 min"
+    },
+    {
+     "id": "b19",
+     "x": 54.5,
+     "y": 315.4,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Spare"
+    },
+    {
+     "id": "b20",
+     "x": 200.2,
+     "y": 314.5,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "400 t"
+    },
+    {
+     "id": "b21",
+     "x": 339.5,
+     "y": 315.7,
+     "w": 25,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "9 min"
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19",
+     "b20",
+     "b21"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     },
+     {
+      "id": "b3",
+      "level": 2
+     },
+     {
+      "id": "b6",
+      "level": 3
+     },
+     {
+      "id": "b9",
+      "level": 2
+     }
+    ],
+    "listItems": [
+     "b7",
+     "b8"
+    ],
+    "tables": [
+     {
+      "cells": [
+       {
+        "id": "b10",
+        "r": 0,
+        "c": 0
+       },
+       {
+        "id": "b11",
+        "r": 0,
+        "c": 1
+       },
+       {
+        "id": "b12",
+        "r": 0,
+        "c": 2
+       },
+       {
+        "id": "b13",
+        "r": 1,
+        "c": 0
+       },
+       {
+        "id": "b14",
+        "r": 1,
+        "c": 1
+       },
+       {
+        "id": "b15",
+        "r": 1,
+        "c": 2
+       },
+       {
+        "id": "b16",
+        "r": 2,
+        "c": 0
+       },
+       {
+        "id": "b17",
+        "r": 2,
+        "c": 1
+       },
+       {
+        "id": "b18",
+        "r": 2,
+        "c": 2
+       },
+       {
+        "id": "b19",
+        "r": 3,
+        "c": 0
+       },
+       {
+        "id": "b20",
+        "r": 3,
+        "c": 1
+       },
+       {
+        "id": "b21",
+        "r": 3,
+        "c": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "a1",
+   "kind": "adversarial",
+   "note": "two columns with an 8 pt gutter, narrower than the cut threshold",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 54.2,
+     "y": 23.9,
+     "w": 140,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Dense"
+    },
+    {
+     "id": "b1",
+     "x": 285.9,
+     "y": 756.3,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 29"
+    },
+    {
+     "id": "b2",
+     "x": 199.9,
+     "y": 69.6,
+     "w": 120,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Dense Layout"
+    },
+    {
+     "id": "b3",
+     "x": 54.1,
+     "y": 104.4,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The lock keeper schedules each fuel barge"
+    },
+    {
+     "id": "b4",
+     "x": 54,
+     "y": 118,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "once the water level is confirmed. The tide"
+    },
+    {
+     "id": "b5",
+     "x": 54.1,
+     "y": 132.1,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "table records each tide table during the"
+    },
+    {
+     "id": "b6",
+     "x": 54,
+     "y": 146.3,
+     "w": 209,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "second spring tide. The cargo manifest"
+    },
+    {
+     "id": "b7",
+     "x": 54.3,
+     "y": 161.3,
+     "w": 209,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "records each cargo manifest before the"
+    },
+    {
+     "id": "b8",
+     "x": 53.8,
+     "y": 176.2,
+     "w": 247.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "morning shift begins. The signal lamp signals"
+    },
+    {
+     "id": "b9",
+     "x": 54.5,
+     "y": 190.1,
+     "w": 242,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each pilot boat as long as the channel stays"
+    },
+    {
+     "id": "b10",
+     "x": 54.1,
+     "y": 204,
+     "w": 242,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "open. The customs shed inspects each customs"
+    },
+    {
+     "id": "b11",
+     "x": 54.1,
+     "y": 218.2,
+     "w": 225.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "shed so that late arrivals can be logged."
+    },
+    {
+     "id": "b12",
+     "x": 310.1,
+     "y": 103.9,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The mooring line clears each lock keeper so"
+    },
+    {
+     "id": "b13",
+     "x": 310.2,
+     "y": 118.2,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "that late arrivals can be logged. The pilot"
+    },
+    {
+     "id": "b14",
+     "x": 309.6,
+     "y": 133.1,
+     "w": 214.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "boat clears each lock keeper before the"
+    },
+    {
+     "id": "b15",
+     "x": 309.7,
+     "y": 146.7,
+     "w": 242,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "morning shift begins. The tide table reports"
+    },
+    {
+     "id": "b16",
+     "x": 310.3,
+     "y": 161.5,
+     "w": 247.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each pilot boat whenever the pilot requests a"
+    },
+    {
+     "id": "b17",
+     "x": 310,
+     "y": 175.2,
+     "w": 236.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "berth. The pilot boat audits each quay wall"
+    },
+    {
+     "id": "b18",
+     "x": 310.2,
+     "y": 189.7,
+     "w": 220,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "whenever the pilot requests a berth. The"
+    },
+    {
+     "id": "b19",
+     "x": 309.9,
+     "y": 204,
+     "w": 247.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "customs shed signals each signal lamp so that"
+    },
+    {
+     "id": "b20",
+     "x": 309.5,
+     "y": 218.3,
+     "w": 154,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "late arrivals can be logged."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19",
+     "b20"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     }
+    ],
+    "listItems": [],
+    "tables": []
+   }
+  },
+  {
+   "id": "a2",
+   "kind": "adversarial",
+   "note": "a poem set in three short columns looks like a table",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 53.9,
+     "y": 24,
+     "w": 140,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Verse"
+    },
+    {
+     "id": "b1",
+     "x": 286.5,
+     "y": 756.5,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 29"
+    },
+    {
+     "id": "b2",
+     "x": 53.8,
+     "y": 70.1,
+     "w": 120,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Harbor Verse"
+    },
+    {
+     "id": "b3",
+     "x": 53.7,
+     "y": 103.4,
+     "w": 44,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "low tide"
+    },
+    {
+     "id": "b4",
+     "x": 199.5,
+     "y": 104.2,
+     "w": 55,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "grey gulls"
+    },
+    {
+     "id": "b5",
+     "x": 340.1,
+     "y": 103.2,
+     "w": 49.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "salt wind"
+    },
+    {
+     "id": "b6",
+     "x": 53.8,
+     "y": 122.5,
+     "w": 55,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "slow boats"
+    },
+    {
+     "id": "b7",
+     "x": 199.7,
+     "y": 121.7,
+     "w": 55,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "rope creak"
+    },
+    {
+     "id": "b8",
+     "x": 340.5,
+     "y": 122.2,
+     "w": 49.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "cold dawn"
+    },
+    {
+     "id": "b9",
+     "x": 54.3,
+     "y": 140.1,
+     "w": 44,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "lamp lit"
+    },
+    {
+     "id": "b10",
+     "x": 199.6,
+     "y": 139.6,
+     "w": 49.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "wet stone"
+    },
+    {
+     "id": "b11",
+     "x": 340.4,
+     "y": 139.6,
+     "w": 44,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "far bell"
+    },
+    {
+     "id": "b12",
+     "x": 54.2,
+     "y": 158.6,
+     "w": 49.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "quiet bay"
+    },
+    {
+     "id": "b13",
+     "x": 200,
+     "y": 158.6,
+     "w": 49.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "tin roofs"
+    },
+    {
+     "id": "b14",
+     "x": 339.6,
+     "y": 157.7,
+     "w": 49.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "last ship"
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     }
+    ],
+    "listItems": [],
+    "tables": []
+   }
+  },
+  {
+   "id": "a3",
+   "kind": "adversarial",
+   "note": "section titles are bold at body size, no size cue",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 53.7,
+     "y": 23.4,
+     "w": 140,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Plain"
+    },
+    {
+     "id": "b1",
+     "x": 286.5,
+     "y": 756.4,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 23"
+    },
+    {
+     "id": "b2",
+     "x": 54.2,
+     "y": 69.4,
+     "w": 120,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Rules of Use"
+    },
+    {
+     "id": "b3",
+     "x": 53.9,
+     "y": 104.5,
+     "w": 27.5,
+     "h": 11,
+     "size": 11,
+     "bold": true,
+     "text": "Entry"
+    },
+    {
+     "id": "b4",
+     "x": 54.2,
+     "y": 126.9,
+     "w": 484,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The dredging crew reports each signal lamp after the weekly safety review. The quay wall"
+    },
+    {
+     "id": "b5",
+     "x": 54.2,
+     "y": 140,
+     "w": 456.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "closes each lock keeper during the second spring tide. The ferry berth repairs each"
+    },
+    {
+     "id": "b6",
+     "x": 53.7,
+     "y": 154.5,
+     "w": 247.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "dredging crew after the weekly safety review."
+    },
+    {
+     "id": "b7",
+     "x": 54.1,
+     "y": 176.6,
+     "w": 22,
+     "h": 11,
+     "size": 11,
+     "bold": true,
+     "text": "Exit"
+    },
+    {
+     "id": "b8",
+     "x": 53.5,
+     "y": 198.7,
+     "w": 495,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The customs shed inspects each customs shed before the morning shift begins. The quay wall"
+    },
+    {
+     "id": "b9",
+     "x": 53.8,
+     "y": 213.1,
+     "w": 489.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "clears each customs shed as long as the channel stays open. The customs shed signals each"
+    },
+    {
+     "id": "b10",
+     "x": 54.3,
+     "y": 228.4,
+     "w": 258.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "customs shed as long as the channel stays open."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     },
+     {
+      "id": "b3",
+      "level": 2
+     },
+     {
+      "id": "b7",
+      "level": 2
+     }
+    ],
+    "listItems": [],
+    "tables": []
+   }
+  },
+  {
+   "id": "a4",
+   "kind": "adversarial",
+   "note": "callout box in a right strip beside a body paragraph",
+   "size": [
+    612,
+    792
+   ],
+   "boxes": [
+    {
+     "id": "b0",
+     "x": 54,
+     "y": 23.6,
+     "w": 148,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Harbor Authority Bulletin  |  Callout"
+    },
+    {
+     "id": "b1",
+     "x": 286.2,
+     "y": 755.6,
+     "w": 28,
+     "h": 8,
+     "size": 8,
+     "bold": false,
+     "text": "Page 15"
+    },
+    {
+     "id": "b2",
+     "x": 53.6,
+     "y": 69.2,
+     "w": 130,
+     "h": 20,
+     "size": 20,
+     "bold": true,
+     "text": "Weather Notes"
+    },
+    {
+     "id": "b3",
+     "x": 54.4,
+     "y": 104.4,
+     "w": 495,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The harbor gate clears each cargo manifest whenever the pilot requests a berth. The signal"
+    },
+    {
+     "id": "b4",
+     "x": 53.8,
+     "y": 118.2,
+     "w": 473,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "lamp schedules each fuel barge so that late arrivals can be logged. The cargo manifest"
+    },
+    {
+     "id": "b5",
+     "x": 53.8,
+     "y": 133.3,
+     "w": 335.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "assigns each signal lamp whenever the pilot requests a berth."
+    },
+    {
+     "id": "b6",
+     "x": 53.8,
+     "y": 155.4,
+     "w": 264,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The fuel barge closes each signal lamp after the"
+    },
+    {
+     "id": "b7",
+     "x": 54.1,
+     "y": 169.8,
+     "w": 280.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "weekly safety review. The harbor gate inspects each"
+    },
+    {
+     "id": "b8",
+     "x": 53.6,
+     "y": 182.9,
+     "w": 269.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "fuel barge as long as the channel stays open. The"
+    },
+    {
+     "id": "b9",
+     "x": 53.5,
+     "y": 197.7,
+     "w": 280.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "signal lamp clears each customs shed as long as the"
+    },
+    {
+     "id": "b10",
+     "x": 53.6,
+     "y": 212.8,
+     "w": 291.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "channel stays open. The cargo manifest schedules each"
+    },
+    {
+     "id": "b11",
+     "x": 54.4,
+     "y": 225.9,
+     "w": 291.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "mooring line so that late arrivals can be logged. The"
+    },
+    {
+     "id": "b12",
+     "x": 53.7,
+     "y": 240.3,
+     "w": 291.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "fuel barge repairs each cargo manifest once the water"
+    },
+    {
+     "id": "b13",
+     "x": 53.9,
+     "y": 255.5,
+     "w": 104.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "level is confirmed."
+    },
+    {
+     "id": "b14",
+     "x": 378,
+     "y": 154.7,
+     "w": 180,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "Remember: report any fog bank to the"
+    },
+    {
+     "id": "b15",
+     "x": 377.7,
+     "y": 168.6,
+     "w": 115,
+     "h": 10,
+     "size": 10,
+     "bold": false,
+     "text": "signal station at once."
+    },
+    {
+     "id": "b16",
+     "x": 54.4,
+     "y": 278,
+     "w": 484,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "The pilot boat inspects each cargo manifest during the second spring tide. The quay wall"
+    },
+    {
+     "id": "b17",
+     "x": 54.4,
+     "y": 291.1,
+     "w": 484,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "reports each customs shed so that late arrivals can be logged. The mooring line inspects"
+    },
+    {
+     "id": "b18",
+     "x": 53.9,
+     "y": 306.7,
+     "w": 280.5,
+     "h": 11,
+     "size": 11,
+     "bold": false,
+     "text": "each signal lamp once the water level is confirmed."
+    }
+   ],
+   "gold": {
+    "order": [
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18"
+    ],
+    "furniture": [
+     "b0",
+     "b1"
+    ],
+    "headings": [
+     {
+      "id": "b2",
+      "level": 1
+     }
+    ],
+    "listItems": [],
+    "tables": []
+   }
+  }
+ ]
+}

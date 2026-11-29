@@ -1,0 +1,16 @@
+{
+  "name": "unflatten",
+  "version": "1.0.0",
+  "description": "Rebuild reading order, headings, lists and tables from flattened, positioned text lines, then score the result against gold structure. Rule-based, zero dependencies, runs in the browser.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "make test",
+    "test:browser": "node tests/browser.mjs",
+    "serve": "python3 -m http.server 8000 --directory docs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1"
+  }
+}
