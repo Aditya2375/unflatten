@@ -9,21 +9,67 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <div class="wrap head-row">
-    <div class="brand"><img src="icon.svg" alt="" width="34" height="34"><div><h1>Unflatten</h1><p class="tag">rebuild document structure from flattened text lines</p></div></div>
-    <nav>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#pages"><img src="icon.svg" alt="" width="26" height="26"><span>Unflatten</span></a>
+    <nav aria-label="Sections">
       <a href="#pages" data-tab="pages" class="tab on">Pages</a>
       <a href="#leaderboard" data-tab="leaderboard" class="tab">Leaderboard</a>
       <a href="#method" data-tab="method" class="tab">Method</a>
     </nav>
+    <a class="src" href="https://github.com/Aditya2375/unflatten">Source</a>
   </div>
 </header>
-<main class="wrap">
 
-  <section id="tab-pages" class="panel">
-    <p class="lede">A PDF text extractor gives you lines with positions and font sizes, not structure. <strong>Unflatten</strong> rebuilds reading order, headings, lists and tables from those lines with plain geometry rules. Every page here is synthetic, with its gold structure specified by construction. Pick a page and switch between the gold answer, the engine and a naive top-to-bottom dump. Red outlines mark boxes the chosen view labels differently from gold.</p>
+<main>
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">layout recovery &middot; 13 KB &middot; no model</p>
+      <h1>A top-to-bottom sort scores <em>74.3%</em>. Reading the page's gutters scores <em>99.0%</em>.</h1>
+      <p class="lede">A PDF extractor hands you lines with positions and font sizes, never structure. Unflatten rebuilds the structure with plain geometry: it finds the column gutters, drops running headers, keeps tables whole, and labels headings and lists. Every page here is synthetic and its gold structure is known by construction, so the score is a real measurement rather than a claim.</p>
+    </div>
+    <figure class="figure" aria-label="Diagram: a two column page read column by column">
+      <svg viewBox="0 0 260 210" role="img" aria-label="Two columns numbered 1 to 8 in reading order, then a table">
+        <rect x="0.5" y="0.5" width="259" height="209" fill="#f7f5ef" stroke="#2a303a"/>
+        <rect x="20" y="16" width="96" height="7" fill="#12151a"/>
+        <g fill="#c2c8d0">
+          <rect x="20" y="36" width="96" height="4"/><rect x="20" y="46" width="88" height="4"/><rect x="20" y="56" width="96" height="4"/><rect x="20" y="66" width="60" height="4"/>
+          <rect x="144" y="36" width="96" height="4"/><rect x="144" y="46" width="72" height="4"/><rect x="144" y="56" width="96" height="4"/><rect x="144" y="66" width="84" height="4"/>
+        </g>
+        <g fill="#0e1116" font-family="ui-monospace, monospace" font-size="7" font-weight="700">
+          <text x="22" y="32">1</text><text x="146" y="32">5</text>
+          <text x="100" y="49">2</text><text x="224" y="49">6</text>
+          <text x="100" y="59">3</text><text x="224" y="59">7</text>
+          <text x="66" y="69">4</text><text x="212" y="69">8</text>
+        </g>
+        <g fill="none" stroke="#8d96a3" stroke-width="1">
+          <rect x="20" y="88" width="220" height="46"/>
+          <path d="M20 103h220M20 118h220M130 88v46"/>
+        </g>
+        <g fill="#c2c8d0"><rect x="26" y="93" width="90" height="4"/><rect x="136" y="93" width="70" height="4"/><rect x="26" y="108" width="80" height="4"/><rect x="136" y="108" width="88" height="4"/><rect x="26" y="123" width="94" height="4"/><rect x="136" y="123" width="60" height="4"/></g>
+        <text x="20" y="150" font-family="ui-monospace, monospace" font-size="7" fill="#5a6472">TABLE KEPT WHOLE</text>
+        <g fill="#c2c8d0"><rect x="20" y="160" width="220" height="4"/><rect x="20" y="170" width="196" height="4"/><rect x="20" y="180" width="210" height="4"/></g>
+        <path d="M121 30v56" stroke="#c8f560" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <text x="124" y="86" font-family="ui-monospace, monospace" font-size="7" fill="#0e1116">gutter 14 pt</text>
+      </svg>
+      <figcaption>The cut is the whole trick: split at the gutter, read down each column, never across it.</figcaption>
+    </figure>
+  </section>
+
+  <div class="wrap"><section class="stats" aria-label="Headline measurements">
+    <div class="stat"><span class="n">99.0%</span><span class="l">engine overall, 24 hand pages</span><span class="s">baseline 74.3%</span></div>
+    <div class="stat"><span class="n">98.3%</span><span class="l">engine overall, 40 damaged pages</span><span class="s">baseline 80.5%</span></div>
+    <div class="stat"><span class="n">93.8%</span><span class="l">reading order after extraction damage</span><span class="s">baseline 84.8%</span></div>
+    <div class="stat"><span class="n">3</span><span class="l">adversarial pages that still beat the rules</span><span class="s">shown red on every page</span></div>
+  </section></div>
+
+  <section id="tab-pages" class="panel wrap">
+    <div class="panel-head">
+      <h2>Page by page</h2>
+      <p class="fine">Pick a page, then switch between the gold answer, the engine and a naive top-to-bottom dump. Red outlines mark boxes the chosen view labels differently from gold; numbers are reading order.</p>
+    </div>
     <div class="ask-bar">
+      <label class="klabel" for="p-select">Page</label>
       <select id="p-select" aria-label="page"></select>
       <div class="seg" id="view-seg" role="group" aria-label="view">
         <button type="button" data-view="gold">Gold</button>
@@ -32,11 +78,11 @@
       </div>
     </div>
     <div class="legend">
-      <span><i class="sw body"></i>text</span><span><i class="sw heading"></i>heading</span><span><i class="sw list"></i>list item</span><span><i class="sw cell"></i>table cell</span><span><i class="sw furniture"></i>header or footer</span><span class="fine">numbers = reading order</span>
+      <span><i class="sw body"></i>text</span><span><i class="sw heading"></i>heading</span><span><i class="sw list"></i>list item</span><span><i class="sw cell"></i>table cell</span><span><i class="sw furniture"></i>header or footer</span><span class="fine">red = disagrees with gold</span>
     </div>
     <div class="page-wrap">
       <div id="sheet-host"></div>
-      <div>
+      <div class="page-side">
         <div class="chips" id="p-scores"></div>
         <p class="fine" id="p-note"></p>
         <h3>Recovered Markdown</h3>
@@ -45,19 +91,26 @@
     </div>
   </section>
 
-  <section id="tab-leaderboard" class="panel hidden">
-    <p class="lede">Scores are averaged over pages. The hand set has 24 pages written to exercise each rule, plus four adversarial ones; three of those still beat the rules. The stress set has 40 randomly composed pages generated after most thresholds were frozen. The noisy set is the same 40 pages after split lines, position wobble and width error. Everything is recomputed in your browser on load.</p>
-    <h2>Hand set (24 pages)</h2>
+  <section id="tab-leaderboard" class="panel wrap hidden">
+    <div class="panel-head">
+      <h2>Every set, every metric</h2>
+      <p class="fine">Scores are averaged over pages. The hand set has 24 pages written to exercise each rule, plus four adversarial ones; three of those still beat the rules. The stress set has 40 randomly composed pages generated after most thresholds were frozen. The noisy set is the same 40 pages after split lines, position wobble and width error. Everything is recomputed in your browser on load.</p>
+    </div>
+    <h3>Hand set <span class="sub">24 pages, 541 lines</span></h3>
     <div class="table-scroll"><table id="agg-hand"><thead></thead><tbody></tbody></table></div>
-    <h2>Stress set (40 random pages)</h2>
+    <h3>Stress set <span class="sub">40 random pages, 1,209 lines</span></h3>
     <div class="table-scroll"><table id="agg-stress"><thead></thead><tbody></tbody></table></div>
-    <h2>Noisy set (the stress pages with extraction damage)</h2>
+    <h3>Noisy set <span class="sub">the stress pages with extraction damage, 1,255 lines</span></h3>
     <div class="table-scroll"><table id="agg-noisy"><thead></thead><tbody></tbody></table></div>
-    <h2>Pages where the engine loses points</h2>
+    <h3>Pages where the engine loses points</h3>
     <div class="table-scroll"><table id="losses"><thead><tr><th>Page</th><th>Set</th><th>What it is</th><th>Metric</th><th>Engine</th><th>Baseline</th></tr></thead><tbody></tbody></table></div>
   </section>
 
-  <section id="tab-method" class="panel hidden">
+  <section id="tab-method" class="panel wrap hidden">
+    <div class="panel-head">
+      <h2>Method</h2>
+      <p class="fine">Every threshold below was fixed before the stress set was generated, except two fixes the noisy set forced, both recorded in the README.</p>
+    </div>
     <dl class="method-dl">
       <dt>Input</dt><dd>Boxes with x, y, width, height, font size, bold flag and text, one box per text line (or per table cell). This is what a PDF text extractor reports. Nothing here parses a PDF or reads pixels.</dd>
       <dt>Furniture</dt><dd>Text in the top or bottom 6% of the page that is smaller than 0.9 times the body size is treated as a running header or footer and dropped from the reading order.</dd>
